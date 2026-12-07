@@ -1,0 +1,424 @@
+medicare_specialty_code,specialty,enrolled_in_medicare,cms_file_date,taxonomy_code,taxonomy_description,crosswalk
+01,General Practice,5360,2026-10-30,208D00000X,Allopathic & Osteopathic Physicians/General Practice,August 2026
+02,General Surgery,23823,2026-10-30,204E00000X,Allopathic & Osteopathic Physicians/Oral & Maxillofacial Surgery,August 2026
+02,General Surgery,23823,2026-10-30,204F00000X,Allopathic & Osteopathic Physicians/Transplant Surgery,August 2026
+02,General Surgery,23823,2026-10-30,207T00000X,Allopathic & Osteopathic Physicians/Neurological Surgery,August 2026
+02,General Surgery,23823,2026-10-30,207X00000X,Allopathic & Osteopathic Physicians/Orthopedic Surgery,August 2026
+02,General Surgery,23823,2026-10-30,207XP3100X,Allopathic & Osteopathic Physicians/Orthopedic Surgery/Pediatric Orthopedic Surgery,August 2026
+02,General Surgery,23823,2026-10-30,207XS0106X,Allopathic & Osteopathic Physicians/Orthopedic Surgery/Hand Surgery,August 2026
+02,General Surgery,23823,2026-10-30,207XS0114X,Allopathic & Osteopathic Physicians/Orthopedic Surgery/Adult Reconstructive Orthopedic Surgery,August 2026
+02,General Surgery,23823,2026-10-30,207XS0117X,Allopathic & Osteopathic Physicians/Orthopedic Surgery/Orthopedic Surgery of the Spine,August 2026
+02,General Surgery,23823,2026-10-30,207XX0004X,Allopathic & Osteopathic Physicians/Orthopedic Surgery/Foot and Ankle Surgery,August 2026
+02,General Surgery,23823,2026-10-30,207XX0005X,Allopathic & Osteopathic Physicians/Orthopedic Surgery/Sports Medicine,August 2026
+02,General Surgery,23823,2026-10-30,207XX0801X,Allopathic & Osteopathic Physicians/Orthopedic Surgery/Orthopedic Trauma,August 2026
+02,General Surgery,23823,2026-10-30,208200000X,Allopathic & Osteopathic Physicians/Plastic Surgery,August 2026
+02,General Surgery,23823,2026-10-30,2082S0099X,Allopathic & Osteopathic Physicians/Plastic Surgery/Plastic Surgery Within the Head & Neck,August 2026
+02,General Surgery,23823,2026-10-30,2082S0105X,Allopathic & Osteopathic Physicians/Plastic Surgery/Surgery of the Hand,August 2026
+02,General Surgery,23823,2026-10-30,208600000X,Allopathic & Osteopathic Physicians/Surgery,August 2026
+02,General Surgery,23823,2026-10-30,2086H0002X,Allopathic & Osteopathic Physicians/Surgery/Hospice and Palliative Medicine,August 2026
+02,General Surgery,23823,2026-10-30,2086S0102X,Allopathic & Osteopathic Physicians/Surgery/Surgical Critical Care,August 2026
+02,General Surgery,23823,2026-10-30,2086S0105X,Allopathic & Osteopathic Physicians/Surgery/Surgery of the Hand,August 2026
+02,General Surgery,23823,2026-10-30,2086S0120X,Allopathic & Osteopathic Physicians/Surgery/Pediatric Surgery,August 2026
+02,General Surgery,23823,2026-10-30,2086S0122X,Allopathic & Osteopathic Physicians/Surgery/Plastic and Reconstructive Surgery,August 2026
+02,General Surgery,23823,2026-10-30,2086S0127X,Allopathic & Osteopathic Physicians/Surgery/Trauma Surgery,August 2026
+02,General Surgery,23823,2026-10-30,2086S0129X,Allopathic & Osteopathic Physicians/Surgery/Vascular Surgery,August 2026
+02,General Surgery,23823,2026-10-30,2086X0206X,Allopathic & Osteopathic Physicians/Surgery/Surgical Oncology,August 2026
+02,General Surgery,23823,2026-10-30,208C00000X,Allopathic & Osteopathic Physicians/Colon & Rectal Surgery,August 2026
+02,General Surgery,23823,2026-10-30,208G00000X,Allopathic & Osteopathic Physicians/Thoracic Surgery (Cardiothoracic Vascular Surgery),August 2026
+03,Allergy/Immunology,3619,2026-10-30,207K00000X,Allopathic & Osteopathic Physicians/Allergy and Immunology,August 2026
+03,Allergy/Immunology,3619,2026-10-30,207KA0200X,Allopathic & Osteopathic Physicians/Allergy and Immunology/Allergy,August 2026
+03,Allergy/Immunology,3619,2026-10-30,207KI0005X,Allopathic & Osteopathic Physicians/Allergy and Immunology/Clinical & Laboratory Immunology,August 2026
+04,Otolaryngology,10086,2026-10-30,207Y00000X,Allopathic & Osteopathic Physicians/ Otolaryngology,August 2026
+04,Otolaryngology,10086,2026-10-30,207YP0228X,Allopathic & Osteopathic Physicians/Otolaryngology/Pediatric Otolaryngology,August 2026
+04,Otolaryngology,10086,2026-10-30,207YS0012X,Allopathic & Osteopathic Physicians/Otolaryngology/Sleep Medicine,August 2026
+04,Otolaryngology,10086,2026-10-30,207YS0123X,Allopathic & Osteopathic Physicians/ Otolaryngology/Facial Plastic Surgery,August 2026
+04,Otolaryngology,10086,2026-10-30,207YX0007X,Allopathic & Osteopathic Physicians/Otolaryngology/Plastic Surgery within the Head & Neck,August 2026
+04,Otolaryngology,10086,2026-10-30,207YX0602X,Allopathic & Osteopathic Physicians/Otolaryngology/Otolaryngic Allergy,August 2026
+04,Otolaryngology,10086,2026-10-30,207YX0901X,Allopathic & Osteopathic Physicians/Otolaryngology/Otology &Neurotology,August 2026
+04,Otolaryngology,10086,2026-10-30,207YX0905X,Allopathic & Osteopathic Physicians/Otolaryngology/Otolaryngology/Facial Plastic Surgery,August 2026
+05,Anesthesiology,45850,2026-10-30,207L00000X,Allopathic & Osteopathic Physicians/Anesthesiology,August 2026
+05,Anesthesiology,45850,2026-10-30,207LA0401X,Allopathic & Osteopathic Physicians/Anesthesiology/Addiction Medicine,August 2026
+05,Anesthesiology,45850,2026-10-30,207LC0200X,Allopathic & Osteopathic Physicians/Anesthesiology/Critical Care Medicine,August 2026
+05,Anesthesiology,45850,2026-10-30,207LH0002X,Allopathic & Osteopathic Physicians/Anesthesiology/Hospice and Palliative Medicine,August 2026
+05,Anesthesiology,45850,2026-10-30,207LP2900X,Allopathic & Osteopathic Physicians/Anesthesiology/Pain Medicine,August 2026
+05,Anesthesiology,45850,2026-10-30,207LP3000X,Allopathic & Osteopathic Physicians/Anesthesiology/Pediatric Anesthesiology,August 2026
+06,Cardiovascular Disease (Cardiology),21586,2026-10-30,207RC0000X,"Allopathic & Osteopathic Physicians/Internal Medicine, Cardiovascular Disease",August 2026
+07,Dermatology,13757,2026-10-30,207N00000X,Allopathic & Osteopathic Physicians/Dermatology,August 2026
+07,Dermatology,13757,2026-10-30,207ND0101X,"Allopathic & Osteopathic Physicians/Dermatology, MOHS-Micrographic Surgery",August 2026
+07,Dermatology,13757,2026-10-30,207ND0900X,"Allopathic & Osteopathic Physicians/Dermatology, Dermapathology",August 2026
+07,Dermatology,13757,2026-10-30,207NI0002X,"Allopathic & Osteopathic Physicians/Dermatology, Clinical & Laboratory Dermatological Immunology",August 2026
+07,Dermatology,13757,2026-10-30,207NP0225X,"Allopathic & Osteopathic Physicians/Dermatology, Pediatric Dermatology",August 2026
+07,Dermatology,13757,2026-10-30,207NS0135X,"Allopathic &Osteopathic Physicians/Dermatology, Procedural Dermatology",August 2026
+08,Family Practice,98808,2026-10-30,207Q00000X,Allopathic & Osteopathic Physicians/Family Medicine,August 2026
+08,Family Practice,98808,2026-10-30,207QA0000X,"Allopathic & Osteopathic Physicians/Family Medicine, Adolescent Medicine",August 2026
+08,Family Practice,98808,2026-10-30,207QA0401X,"Allopathic & Osteopathic Physicians/Family Medicine, Addiction Medicine",August 2026
+08,Family Practice,98808,2026-10-30,207QA0505X,"Allopathic & Osteopathic Physicians/Family Medicine, Adult Medicine",August 2026
+08,Family Practice,98808,2026-10-30,207QB0002X,"Allopathic & Osteopathic Physicians/Family Medicine, Bariatric Medicine",August 2026
+08,Family Practice,98808,2026-10-30,207QD0401X,Allopathic & Osteopathic Physicians/Family Medicine/Diabetology,August 2026
+08,Family Practice,98808,2026-10-30,207QG0300X,"Allopathic & Osteopathic Physicians/Family Medicine, Geriatric Medicine",August 2026
+08,Family Practice,98808,2026-10-30,207QH0002X,"Allopathic & Osteopathic Physicians/Family Medicine, Hospice and Palliative Medicine",August 2026
+08,Family Practice,98808,2026-10-30,207QS0010X,"Allopathic & Osteopathic Physicians/Family Medicine, Sports Medicine",August 2026
+08,Family Practice,98808,2026-10-30,207QS1201X,"Allopathic & Osteopathic Physicians/Family Medicine, Sleep Medicine",August 2026
+09,Interventional Pain Management,1498,2026-10-30,208VP0014X,"Allopathic & Osteopathic Physicians/Pain Medicine, Interventional Pain Medicine",August 2026
+10,Gastroenterology,16187,2026-10-30,207RG0100X,"Allopathic & Osteopathic Physicians/Internal Medicine, Gastroenterology",August 2026
+11,Internal Medicine,107230,2026-10-30,207QB0505X,Allopathic & Osteopathic Physicians/Internal Medicine/Diabetology,August 2026
+11,Internal Medicine,107230,2026-10-30,207R00000X,Allopathic & Osteopathic Physicians/Internal Medicine,August 2026
+11,Internal Medicine,107230,2026-10-30,207RA0000X,"Allopathic & Osteopathic Physicians/Internal Medicine, Adolescent Medicine",August 2026
+11,Internal Medicine,107230,2026-10-30,207RA0001X,Allopathic & Osteopathic Physicians/Advanced Heart Failure and Transplant Cardiology,August 2026
+11,Internal Medicine,107230,2026-10-30,207RA0201X,"Allopathic & Osteopathic Physicians/Internal Medicine, Allergy & Immunology",August 2026
+11,Internal Medicine,107230,2026-10-30,207RA0401X,"Allopathic & Osteopathic Physicians/Internal Medicine, Addiction Medicine",August 2026
+11,Internal Medicine,107230,2026-10-30,207RB0002X,"Allopathic & Osteopathic Physicians/Internal Medicine, Bariatric Medicine",August 2026
+11,Internal Medicine,107230,2026-10-30,207RC0000X,"Allopathic & Osteopathic Physicians/Internal Medicine, Cardiovascular Disease",August 2026
+11,Internal Medicine,107230,2026-10-30,207RC0200X,"Allopathic & Osteopathic Physicians/Internal Medicine, Critical Care Medicine",August 2026
+11,Internal Medicine,107230,2026-10-30,207RE0101X,"Allopathic & Osteopathic Physicians/Internal Medicine, Endocrinology, Diabetes, & Metabolism",August 2026
+11,Internal Medicine,107230,2026-10-30,207RG0100X,"Allopathic & Osteopathic Physicians/Internal Medicine, Gastroenterology",August 2026
+11,Internal Medicine,107230,2026-10-30,207RG0300X,"Allopathic & Osteopathic Physicians/Internal Medicine, Geriatric Medicine",August 2026
+11,Internal Medicine,107230,2026-10-30,207RH0000X,"Allopathic & Osteopathic Physicians/Internal Medicine, Hematology",August 2026
+11,Internal Medicine,107230,2026-10-30,207RH0002X,"Allopathic & Osteopathic Physicians/Internal Medicine, Hospice and Palliative Medicine",August 2026
+11,Internal Medicine,107230,2026-10-30,207RH0003X,"Allopathic & Osteopathic Physicians/Internal Medicine, Hematology & Oncology",August 2026
+11,Internal Medicine,107230,2026-10-30,207RI0001X,"Allopathic & Osteopathic Physicians/Internal Medicine, Clinical & Laboratory Immunology",August 2026
+11,Internal Medicine,107230,2026-10-30,207RI0008X,"Allopathic & Osteopathic Physicians/Internal Medicine, Hepatology",August 2026
+11,Internal Medicine,107230,2026-10-30,207RI0200X,"Allopathic & Osteopathic Physicians/Internal Medicine, Infectious Disease",August 2026
+11,Internal Medicine,107230,2026-10-30,207RM1200X,"Allopathic & Osteopathic Physicians/Internal Medicine, Magnetic Resonance Imaging (MRI)",August 2026
+11,Internal Medicine,107230,2026-10-30,207RN0300X,"Allopathic & Osteopathic Physicians/Internal Medicine, Nephrology",August 2026
+11,Internal Medicine,107230,2026-10-30,207RP1001X,"Allopathic & Osteopathic Physicians/Internal Medicine, Pulmonary Disease",August 2026
+11,Internal Medicine,107230,2026-10-30,207RR0500X,"Allopathic & Osteopathic Physicians/Internal Medicine, Rheumatology",August 2026
+11,Internal Medicine,107230,2026-10-30,207RS0010X,"Allopathic & Osteopathic Physicians/Internal Medicine, Sports Medicine",August 2026
+11,Internal Medicine,107230,2026-10-30,207RS0012X,"Allopathic & Osteopathic Physicians/Internal Medicine, Sleep Medicine",August 2026
+11,Internal Medicine,107230,2026-10-30,207RT0003X,"Allopathic & Osteopathic Physicians/Internal Medicine, Transplant Hepatology",August 2026
+11,Internal Medicine,107230,2026-10-30,207RX0202X,"Allopathic & Osteopathic Physicians/Internal Medicine, Medical Oncology",August 2026
+12,Osteopathic Manipulative Medicine,878,2026-10-30,204C00000X,"Allopathic & Osteopathic Physicians/Neuromusculoskeletal Medicine, Sports Medicine",August 2026
+12,Osteopathic Manipulative Medicine,878,2026-10-30,204D00000X,Allopathic & Osteopathic Physicians/Neuromusculoskeletal Medicine & OMM,August 2026
+13,Neurology,19061,2026-10-30,2084A2900X,Allopathic & Osteopathic Physicians/Psychiatry & Neurology/Neurocritical Care,August 2026
+13,Neurology,19061,2026-10-30,2084E0001X,"Allopathic & Osteopathic Physicians/Psychiatry and Neurology, Epilepsy",August 2026
+13,Neurology,19061,2026-10-30,2084N0400X,"Allopathic & Osteopathic Physicians/Psychiatry and Neurology, Neurology",August 2026
+13,Neurology,19061,2026-10-30,2084N0402X,"Allopathic & Osteopathic Physicians/Psychiatry and Neurology, Neurology with Special Qualifications in Child Neurology",August 2026
+13,Neurology,19061,2026-10-30,2085N0700X,Allopathic & Osteopathic Physicians/Radiology/Neuroradiology,August 2026
+14,Neurosurgery,5837,2026-10-30,207T00000X,Allopathic & Osteopathic Physicians/Neurological Surgery,August 2026
+15,Speech Language Pathologist,8631,2026-10-30,235Z00000X,"Speech, Language and Hearing Service Providers",August 2026
+16,Obstetrics & Gynecology,34867,2026-10-30,207V00000X,Allopathic & Osteopathic Physicians/Obstetrics & Gynecology,August 2026
+16,Obstetrics & Gynecology,34867,2026-10-30,207VB0002X,"Allopathic & Osteopathic Physicians/Obstetrics & Gynecology, Bariatric Medicine",August 2026
+16,Obstetrics & Gynecology,34867,2026-10-30,207VC0200X,"Allopathic & Osteopathic Physicians/Obstetrics & Gynecology, Critical Care Medicine",August 2026
+16,Obstetrics & Gynecology,34867,2026-10-30,207VC0300X,Complex Family Planning,August 2026
+16,Obstetrics & Gynecology,34867,2026-10-30,207VE0102X,"Allopathic & Osteopathic Physicians/Obstetrics & Gynecology, Reproductive Endocrinology",August 2026
+16,Obstetrics & Gynecology,34867,2026-10-30,207VF0040X,"Allopathic & Osteopathic Physicians/Obstetrics & Gynecology, Female Pelvic Medicine and Reconstructive Surgery",August 2026
+16,Obstetrics & Gynecology,34867,2026-10-30,207VG0400X,"Allopathic & Osteopathic Physicians/Obstetrics & Gynecology, Gynecology",August 2026
+16,Obstetrics & Gynecology,34867,2026-10-30,207VH0002X,"Allopathic & Osteopathic Physicians/Obstetrics & Gynecology, Hospice and Palliative Medicine",August 2026
+16,Obstetrics & Gynecology,34867,2026-10-30,207VM0101X,"Allopathic & Osteopathic Physicians/Obstetrics & Gynecology, Maternal & Fetal Medicine",August 2026
+16,Obstetrics & Gynecology,34867,2026-10-30,207VX0000X,"Allopathic & Osteopathic Physicians/Obstetrics & Gynecology, Obstetrics",August 2026
+16,Obstetrics & Gynecology,34867,2026-10-30,207VX0201X,"Allopathic & Osteopathic Physicians/Obstetrics & Gynecology, Gynecologic Oncology",August 2026
+17,Hospice and Palliative Care,2313,2026-10-30,207LH0002X,"Allopathic & Osteopathic Physicians/Surgery/Hospice and Palliative Medicine, Anesthesiology",August 2026
+17,Hospice and Palliative Care,2313,2026-10-30,207PH0002X,"Allopathic & Osteopathic Physicians/Surgery/Hospice and Palliative Medicine, Emergency Medicine",August 2026
+17,Hospice and Palliative Care,2313,2026-10-30,207QH0002X,"Allopathic & Osteopathic Physicians/Surgery/Hospice and Palliative Medicine, Family Practice",August 2026
+17,Hospice and Palliative Care,2313,2026-10-30,207RH0002X,"Allopathic & Osteopathic Physicians/Surgery/Hospice and Palliative Medicine, Internal Medicine",August 2026
+17,Hospice and Palliative Care,2313,2026-10-30,207VH0002X,"Allopathic & Osteopathic Physicians/Surgery/Hospice and Palliative Medicine, Obstetrics & Gynecology",August 2026
+17,Hospice and Palliative Care,2313,2026-10-30,2084H0002X,"Allopathic & Osteopathic Physicians/Surgery/Hospice and Palliative Medicine, Neuropsychiatry",August 2026
+17,Hospice and Palliative Care,2313,2026-10-30,2086H0002X,"Allopathic & Osteopathic Physicians/Surgery/Hospice and Palliative Medicine, General Surgery",August 2026
+18,Ophthalmology,18442,2026-10-30,207W00000X,Allopathic & Osteopathic Physicians/Ophthalmology,August 2026
+18,Ophthalmology,18442,2026-10-30,207WX0009X,"Allopathic & Osteopathic Physicians/Ophthalmology, Glaucoma Specialist",August 2026
+18,Ophthalmology,18442,2026-10-30,207WX0107X,"Allopathic & Osteopathic Physicians/Ophthalmology, Retina Specialist",August 2026
+18,Ophthalmology,18442,2026-10-30,207WX0109X,Allopathic & Osteopathic Physicians/Ophthalmology/Neuro-ophthalmology,August 2026
+18,Ophthalmology,18442,2026-10-30,207WX0110X,Allopathic & Osteopathic Physicians/Ophthalmology/Pediatric Ophthalmology and Strabismus Specialist,August 2026
+18,Ophthalmology,18442,2026-10-30,207WX0120X,"Allopathic & Osteopathic Physicians/Ophthalmology, Cornea and External Diseases Specialist",August 2026
+18,Ophthalmology,18442,2026-10-30,207WX0200X,Allopathic & Osteopathic Physicians/Ophthalmic Plastic and Reconstructive Surgery,August 2026
+19,Oral Surgery (Dentist only),1212,2026-10-30,1223S0112X,"Allopathic & Osteopathic Physicians/Ophthalmology, Dental Providers/Dentist, Oral & Maxillofacial Surgery",August 2026
+19,Oral Surgery (Dentist only),1212,2026-10-30,207WX0108X,"Allopathic & Osteopathic Physicians/Ophthalmology, Uveitis and Ocular Inflammatory Disease",August 2026
+20,Orthopedic Surgery,23619,2026-10-30,207X00000X,Allopathic & Osteopathic Physicians/Orthopedic Surgery,August 2026
+20,Orthopedic Surgery,23619,2026-10-30,207XP3100X,"Allopathic & Osteopathic Physicians/Orthopedic Surgery, Pediatric Orthopedic Surgery",August 2026
+20,Orthopedic Surgery,23619,2026-10-30,207XS0106X,"Allopathic & Osteopathic Physicians/Orthopedic Surgery, Hand Surgery",August 2026
+20,Orthopedic Surgery,23619,2026-10-30,207XS0114X,"Allopathic & Osteopathic Physicians/Orthopedic Surgery, Adult Reconstructive Orthopedic Surgery",August 2026
+20,Orthopedic Surgery,23619,2026-10-30,207XS0117X,"Allopathic & Osteopathic Physicians/Orthopedic Surgery, Orthopedic Surgery of the Spine",August 2026
+20,Orthopedic Surgery,23619,2026-10-30,207XX0004X,"Allopathic & Osteopathic Physicians/Orthopedic Surgery, Foot and Ankle Surgery",August 2026
+20,Orthopedic Surgery,23619,2026-10-30,207XX0005X,"Allopathic & Osteopathic Physicians/Orthopedic Surgery, Sports Medicine",August 2026
+20,Orthopedic Surgery,23619,2026-10-30,207XX0801X,"Allopathic & Osteopathic Physicians/Orthopedic Surgery, Orthopedic Trauma",August 2026
+21,Clinical Cardiac Electrophysiology,2844,2026-10-30,207RC0001X,"Allopathic & Osteopathic Physicians/Internal Medicine, Clinical Cardiatric Electrophysiology",August 2026
+22,Pathology,13213,2026-10-30,207ZB0001X,"Allopathic & Osteopathic Physicians/Pathology, Blood Banking & Transfusion Medicine",August 2026
+22,Pathology,13213,2026-10-30,207ZC0006X,"Allopathic & Osteopathic Physicians/Pathology, Clinical Pathology",August 2026
+22,Pathology,13213,2026-10-30,207ZC0008X,Allopathic & Osteopathic Physicians/Pathology/Clinical Informatics,August 2026
+22,Pathology,13213,2026-10-30,207ZC0500X,"Allopathic & Osteopathic Physicians/Pathology, Cytopathology",August 2026
+22,Pathology,13213,2026-10-30,207ZD0900X,"Allopathic & Osteopathic Physicians/Pathology, Dermapathology",August 2026
+22,Pathology,13213,2026-10-30,207ZF0201X,"Allopathic & Osteopathic Physicians/Pathology, Forensic Pathology",August 2026
+22,Pathology,13213,2026-10-30,207ZH0000X,"Allopathic & Osteopathic Physicians/Pathology, Hematology",August 2026
+22,Pathology,13213,2026-10-30,207ZI0100X,"Allopathic & Osteopathic Physicians/Pathology, Immunopathology",August 2026
+22,Pathology,13213,2026-10-30,207ZM0300X,"Allopathic & Osteopathic Physicians/Pathology, Medical Microbiology",August 2026
+22,Pathology,13213,2026-10-30,207ZN0500X,"Allopathic & Osteopathic Physicians/Pathology, Neuropathology",August 2026
+22,Pathology,13213,2026-10-30,207ZP0007X,"Allopathic & Osteopathic Physicians/Pathology, Molecular Genetic Pathology",August 2026
+22,Pathology,13213,2026-10-30,207ZP0101X,"Allopathic & Osteopathic Physicians/Pathology, Anatomic Pathology",August 2026
+22,Pathology,13213,2026-10-30,207ZP0102X,"Allopathic & Osteopathic Physicians/Pathology, Anatomic Pathology & Clinical Pathology",August 2026
+22,Pathology,13213,2026-10-30,207ZP0104X,"Allopathic & Osteopathic Physicians/Pathology, Chemical Pathology",August 2026
+22,Pathology,13213,2026-10-30,207ZP0105X,"Allopathic & Osteopathic Physicians/Pathology, Clinical Pathology/Laboratory Medicine",August 2026
+22,Pathology,13213,2026-10-30,207ZP0213X,"Allopathic & Osteopathic Physicians/Pathology, Pediatric Pathology",August 2026
+23,Sports Medicine,2413,2026-10-30,204C00000X,"Allopathic & Osteopathic Physicians/Neuromusculoskeletal Medicine, Sports Medicine",August 2026
+23,Sports Medicine,2413,2026-10-30,207PS0010X,"Allopathic & Osteopathic Physicians/Emergency Medicine, Sports Medicine",August 2026
+23,Sports Medicine,2413,2026-10-30,207QS0010X,"Allopathic & Osteopathic Physicians/Family Medicine, Sports Medicine",August 2026
+23,Sports Medicine,2413,2026-10-30,207RS0010X,"Allopathic & Osteopathic Physicians/Internal Medicine, Sports Medicine",August 2026
+23,Sports Medicine,2413,2026-10-30,207XX0005X,Allopathic & Osteopathic Physicians/Orthopedic Surgery/Sports Medicine,August 2026
+23,Sports Medicine,2413,2026-10-30,2080S0010X,"Allopathic & Osteopathic Physicians/Pediatrics, Sports Medicine",August 2026
+23,Sports Medicine,2413,2026-10-30,2081P0301X,"Allopathic & Osteopathic Physicians/Physical Medicine & Rehabilitation, Brain Injury",August 2026
+23,Sports Medicine,2413,2026-10-30,2081S0010X,"Allopathic & Osteopathic Physicians/Physical Medicine & Rehabilitation, Sports Medicine",August 2026
+23,Sports Medicine,2413,2026-10-30,2083S0010X,"Allopathic & Osteopathic Physicians/Preventive Medicine, Sports Medicine",August 2026
+23,Sports Medicine,2413,2026-10-30,2084S0010X,"Allopathic & Osteopathic Physicians/ Psychiatry & Neurology, Sports Medicine",August 2026
+24,Plastic and Reconstructive Surgery,4770,2026-10-30,208200000X,Allopathic & Osteopathic Physicians/Plastic Surgery,August 2026
+24,Plastic and Reconstructive Surgery,4770,2026-10-30,2082S0099X,"Allopathic & Osteopathic Physicians/Plastic Surgery, Plastic Surgery Within the Head and Neck",August 2026
+24,Plastic and Reconstructive Surgery,4770,2026-10-30,2082S0105X,"Allopathic & Osteopathic Physicians/Plastic Surgery, Surgery of the Hand",August 2026
+25,Physical Medicine and Rehabilitation,9466,2026-10-30,208100000X,Allopathic & Osteopathic Physicians/Physical Medicine & Rehabilitation,August 2026
+25,Physical Medicine and Rehabilitation,9466,2026-10-30,2081H0002X,"Allopathic & Osteopathic Physicians/Physical Medicine & Rehabilitation, Hospice and Palliative Medicine",August 2026
+25,Physical Medicine and Rehabilitation,9466,2026-10-30,2081N0008X,"Allopathic & Osteopathic Physicians/Physical Medicine & Rehabilitation, Neuromuscular Medicine",August 2026
+25,Physical Medicine and Rehabilitation,9466,2026-10-30,2081P0004X,"Allopathic & Osteopathic Physicians/Physical Medicine & Rehabilitation, Spinal Cord Injury Medicine",August 2026
+25,Physical Medicine and Rehabilitation,9466,2026-10-30,2081P0010X,"Allopathic & Osteopathic Physicians/Physical Medicine & Rehabilitation, Pediatric Rehabilitation Medicine",August 2026
+25,Physical Medicine and Rehabilitation,9466,2026-10-30,2081P2900X,"Allopathic & Osteopathic Physicians/Physical Medicine & Rehabilitation, Pain Medicine",August 2026
+25,Physical Medicine and Rehabilitation,9466,2026-10-30,2081S0010X,"Allopathic & Osteopathic Physicians/Physical Medicine & Rehabilitation, Sports Medicine",August 2026
+26,Psychiatry,28824,2026-10-30,2084P0301X,"Allopathic & Osteopathic Physicians/Psychiatry & Neurology/Respiratory, Developmental, Rehabilitative and Restorative Service , Brain Injury Medicine",August 2026
+26,Psychiatry,28824,2026-10-30,2084P0800X,Allopathic & Osteopathic Physicians/Psychiatry,August 2026
+27,Geriatric Psychiatry,179,2026-10-30,207QG0300X,"Allopathic & Osteopathic Physicians/Family Medicine, Geriatric Medicine",August 2026
+28,Colorectal Surgery (Proctology),1873,2026-10-30,208C00000X,Allopathic & Osteopathic Physicians/Colon & Rectal Surgery,August 2026
+29,Pulmonary Disease,11888,2026-10-30,207RP1001X,"Allopathic & Osteopathic Physicians/Internal Medicine, Pulmonary Disease",August 2026
+30,Diagnostic Radiology,35704,2026-10-30,2085D0003X,"Allopathic & Osteopathic Physicians/Radiology, Diagnostic Neuroimaging",August 2026
+30,Diagnostic Radiology,35704,2026-10-30,2085P0229X,"Allopathic & Osteopathic Physicians/Radiology, Pediatric Radiology",August 2026
+30,Diagnostic Radiology,35704,2026-10-30,2085R0202X,"Allopathic & Osteopathic Physicians/Radiology, Diagnostic Radiology",August 2026
+30,Diagnostic Radiology,35704,2026-10-30,2085R0205X,"Allopathic & Osteopathic Physicians/Radiology, Radiological Physics",August 2026
+30,Diagnostic Radiology,35704,2026-10-30,2085U0001X,"Allopathic & Osteopathic Physicians/Radiology, Diagnostic Ultrasound",August 2026
+32,Anesthesiology Assistant,4415,2026-10-30,367H00000X,Physician Assistants & Advanced Practice Nursing Providers/Anesthesiologist Assistant,August 2026
+33,Thoracic Surgery,3055,2026-10-30,208G00000X,Allopathic & Osteopathic Physicians/Thoracic Surgery (Cardiothoracic Vascular Surgery),August 2026
+34,Urology,10402,2026-10-30,208800000X,Allopathic & Osteopathic Physicians/Urology,August 2026
+34,Urology,10402,2026-10-30,2088F0040X,Female Pelvic Medicine & Reconstructive Surgery,August 2026
+34,Urology,10402,2026-10-30,2088P0231X,"Allopathic & Osteopathic Physicians/Urology, Pediatric Urology",August 2026
+35,Chiropractic,40041,2026-10-30,111N00000X,Chiropractic Providers/Chiropractor,August 2026
+35,Chiropractic,40041,2026-10-30,111NI0013X,"Chiropractic Providers/Chiropractor, Independent Medical Examiner",August 2026
+35,Chiropractic,40041,2026-10-30,111NI0900X,"Chiropractic Providers/Chiropractor, Internist",August 2026
+35,Chiropractic,40041,2026-10-30,111NN0400X,"Chiropractic Providers/Chiropractor, Neurology",August 2026
+35,Chiropractic,40041,2026-10-30,111NN1001X,"Chiropractic Providers/Chiropractor, Nutrition",August 2026
+35,Chiropractic,40041,2026-10-30,111NP0017X,"Chiropractic Providers/Chiropractor, Pediatric Chiropractor",August 2026
+35,Chiropractic,40041,2026-10-30,111NR0200X,"Chiropractic Providers/Chiropractor, Radiology",August 2026
+35,Chiropractic,40041,2026-10-30,111NR0400X,"Chiropractic Providers/Chiropractor, Rehabilitation",August 2026
+35,Chiropractic,40041,2026-10-30,111NS0005X,"Chiropractic Providers/Chiropractor, Sports Physician",August 2026
+35,Chiropractic,40041,2026-10-30,111NT0100X,"Chiropractic Providers/Chiropractor, Thermography",August 2026
+35,Chiropractic,40041,2026-10-30,111NX0100X,"Chiropractic Providers/Chiropractor, Occupational Medicine",August 2026
+35,Chiropractic,40041,2026-10-30,111NX0800X,"Chiropractic Providers/Chiropractor, Orthopedic",August 2026
+36,Nuclear Medicine,646,2026-10-30,207U00000X,Allopathic & Osteopathic Physicians/Nuclear Medicine,August 2026
+36,Nuclear Medicine,646,2026-10-30,207UN0901X,"Allopathic & Osteopathic Physicians/Nuclear Medicine, Nuclear Cardiology",August 2026
+36,Nuclear Medicine,646,2026-10-30,207UN0902X,"Allopathic & Osteopathic Physicians/Nuclear Medicine, Nuclear Imaging & Therapy",August 2026
+36,Nuclear Medicine,646,2026-10-30,207UN0903X,"Allopathic & Osteopathic Physicians/Nuclear Medicine, In Vivo & In Vitro Nuclear Medicine",August 2026
+36,Nuclear Medicine,646,2026-10-30,2085N0904X,Allopathic & Osteopathic Physicians/Radiology/Neuroradiology/Nuclear Radiology,August 2026
+37,Pediatric Medicine,12735,2026-10-30,208000000X,Allopathic & Osteopathic Physicians/Pediatrics,August 2026
+37,Pediatric Medicine,12735,2026-10-30,2080A0000X,"Allopathic & Osteopathic Physicians/Pediatrics, Adolescent Medicine",August 2026
+37,Pediatric Medicine,12735,2026-10-30,2080B0002X,Allopathic & Osteopathic Physicians/Pediatrics/Obesity Medicine,August 2026
+37,Pediatric Medicine,12735,2026-10-30,2080C0008X,Allopathic & Osteopathic Physicians/Pediatrics/Child Abuse Pediatrics,August 2026
+37,Pediatric Medicine,12735,2026-10-30,2080H0002X,"Allopathic & Osteopathic Physicians/Pediatrics, Hospice and Palliative Medicine",August 2026
+37,Pediatric Medicine,12735,2026-10-30,2080I0007X,"Allopathic & Osteopathic Physicians/Pediatrics, Clinical & Laboratory Immunology",August 2026
+37,Pediatric Medicine,12735,2026-10-30,2080N0001X,"Allopathic & Osteopathic Physicians/Pediatrics, Neonatal-Perinatal Medicine",August 2026
+37,Pediatric Medicine,12735,2026-10-30,2080P0006X,"Allopathic & Osteopathic Physicians/Pediatrics, Developmental–Behavioral Pediatrics",August 2026
+37,Pediatric Medicine,12735,2026-10-30,2080P0008X,"Allopathic & Osteopathic Physicians/Pediatrics, Neurodevelopmental Disabilities",August 2026
+37,Pediatric Medicine,12735,2026-10-30,2080P0201X,"Allopathic & Osteopathic Physicians/Pediatrics, Pediatric Allergy & Immunology",August 2026
+37,Pediatric Medicine,12735,2026-10-30,2080P0202X,"Allopathic & Osteopathic Physicians/Pediatrics, Pediatric Cardiology",August 2026
+37,Pediatric Medicine,12735,2026-10-30,2080P0203X,"Allopathic & Osteopathic Physicians/Pediatrics, Pediatric Critical Care Medicine",August 2026
+37,Pediatric Medicine,12735,2026-10-30,2080P0204X,"Allopathic & Osteopathic Physicians/Pediatrics, Pediatric Emergency Medicine",August 2026
+37,Pediatric Medicine,12735,2026-10-30,2080P0205X,"Allopathic & Osteopathic Physicians/Pediatrics, Pediatric Endocrinology",August 2026
+37,Pediatric Medicine,12735,2026-10-30,2080P0206X,"Allopathic & Osteopathic Physicians/Pediatrics, Pediatric Gastroenterology",August 2026
+37,Pediatric Medicine,12735,2026-10-30,2080P0207X,"Allopathic & Osteopathic Physicians/Pediatrics, Pediatric Hematology-Oncology",August 2026
+37,Pediatric Medicine,12735,2026-10-30,2080P0208X,"Allopathic & Osteopathic Physicians/Pediatrics, Pediatric Infectious Diseases",August 2026
+37,Pediatric Medicine,12735,2026-10-30,2080P0210X,"Allopathic & Osteopathic Physicians/Pediatrics, Pediatric Nephrology",August 2026
+37,Pediatric Medicine,12735,2026-10-30,2080P0214X,"Allopathic & Osteopathic Physicians/Pediatrics, Pediatric Pulmonology",August 2026
+37,Pediatric Medicine,12735,2026-10-30,2080P0216X,"Allopathic & Osteopathic Physicians/Pediatrics, Pediatric Rheumatology",August 2026
+37,Pediatric Medicine,12735,2026-10-30,2080S0010X,"Allopathic & Osteopathic Physicians/Pediatrics, Sports Medicine",August 2026
+37,Pediatric Medicine,12735,2026-10-30,2080S0012X,"Allopathic & Osteopathic Physicians/Pediatrics, Sleep Medicine",August 2026
+37,Pediatric Medicine,12735,2026-10-30,2080T0002X,"Allopathic & Osteopathic Physicians/Pediatrics, Medical Toxicology",August 2026
+37,Pediatric Medicine,12735,2026-10-30,2080T0004X,"Allopathic & Osteopathic Physicians/Pediatrics, Pediatric Transplant Hepatology",August 2026
+38,Geriatric Medicine,2050,2026-10-30,207QG0300X,"Allopathic & Osteopathic Physicians/Family Medicine, Geriatric Medicine",August 2026
+38,Geriatric Medicine,2050,2026-10-30,207RG0300X,"Allopathic & Osteopathic Physicians/Internal Medicine, Geriatric Medicine",August 2026
+39,Nephrology,10186,2026-10-30,207RN0300X,"Allopathic & Osteopathic Physicians/Internal Medicine, Nephrology",August 2026
+40,Hand Surgery,1809,2026-10-30,207XS0106X,"Allopathic & Osteopathic Physicians/Orthopedic Surgery, Hand Surgery",August 2026
+40,Hand Surgery,1809,2026-10-30,2082S0105X,"Allopathic & Osteopathic Physicians/Plastic Surgery, Surgery of the Hand",August 2026
+40,Hand Surgery,1809,2026-10-30,2086S0105X,"Allopathic & Osteopathic Physicians/Surgery, Surgery of the Hand",August 2026
+41,Optometry,37420,2026-10-30,152W00000X,Eye and Vision Service Providers/Optometrist,August 2026
+41,Optometry,37420,2026-10-30,152WC0802X,"Eye and Vision Service Providers/Optometrist, Corneal and Contact Management",August 2026
+41,Optometry,37420,2026-10-30,152WL0500X,"Eye and Vision Service Providers/Optometrist, Low Vision Rehabilitation",August 2026
+41,Optometry,37420,2026-10-30,152WP0200X,"Eye and Vision Service Providers/Optometrist, Pediatrics",August 2026
+41,Optometry,37420,2026-10-30,152WS0006X,"Eye and Vision Service Providers/Optometrist, Sports Vision",August 2026
+41,Optometry,37420,2026-10-30,152WV0400X,"Eye and Vision Service Providers/Optometrist, Vision Therapy",August 2026
+41,Optometry,37420,2026-10-30,152WX0102X,"Eye and Vision Service Providers/Optometrist, Occupational Vision",August 2026
+42,Certified Nurse Midwife,5672,2026-10-30,367A00000X,"Physician Assistants & Advanced Practice Nursing Providers/Midwife, Certified Nurse",August 2026
+43,Certified Registered Nurse Anesthetist (CRNA),58803,2026-10-30,367500000X,"Physician Assistants & Advanced Practice Nursing Providers/Nurse Anesthetist, Certified Registered",August 2026
+44,Infectious Disease,7310,2026-10-30,207RI0200X,"Allopathic & Osteopathic Physicians/Internal Medicine, Infectious Disease",August 2026
+46,Endocrinology,7328,2026-10-30,207RE0101X,"Allopathic & Osteopathic Physicians/Internal Medicine, Endocrinology, Diabetes & Metabolism",August 2026
+48,Podiatry,16197,2026-10-30,213E00000X,Podiatric Medicine & Surgery Service Providers/Podiatrist,August 2026
+48,Podiatry,16197,2026-10-30,213EG0000X,"Podiatric Medicine & Surgery Service Providers/Podiatrist, General Practice",August 2026
+48,Podiatry,16197,2026-10-30,213EP0504X,"Podiatric Medicine & Surgery Service Providers/Podiatrist, Public Medicine",August 2026
+48,Podiatry,16197,2026-10-30,213EP1101X,"Podiatric Medicine & Surgery Service Providers/Podiatrist, Primary Podiatric Medicine",August 2026
+48,Podiatry,16197,2026-10-30,213ER0200X,"Podiatric Medicine & Surgery Service Providers/Podiatrist, Radiology",August 2026
+48,Podiatry,16197,2026-10-30,213ES0000X,"Podiatric Medicine & Surgery Service Providers/Podiatrist, Sports Medicine",August 2026
+48,Podiatry,16197,2026-10-30,213ES0103X,"Podiatric Medicine & Surgery Service Providers/Podiatrist, Foot & Ankle Surgery",August 2026
+48,Podiatry,16197,2026-10-30,213ES0131X,"Podiatric Medicine & Surgery Service Providers/Podiatrist, Foot Surgery",August 2026
+50,Nurse Practitioner,286770,2026-10-30,363L00000X,Physician Assistants & Advanced Practice Nursing Providers/Nurse Practitioner,August 2026
+50,Nurse Practitioner,286770,2026-10-30,363LA2100X,"Physician Assistants & Advanced Practice Nursing Providers/Nurse Practitioner, Acute Care",August 2026
+50,Nurse Practitioner,286770,2026-10-30,363LA2200X,"Physician Assistants & Advanced Practice Nursing Providers/Nurse Practitioner, Adult Health",August 2026
+50,Nurse Practitioner,286770,2026-10-30,363LC0200X,"Physician Assistants & Advanced Practice Nursing Providers/Nurse Practitioner, Critical Care Medicine",August 2026
+50,Nurse Practitioner,286770,2026-10-30,363LC1500X,"Physician Assistants & Advanced Practice Nursing Providers/Nurse Practitioner, Community Health",August 2026
+50,Nurse Practitioner,286770,2026-10-30,363LF0000X,"Physician Assistants & Advanced Practice Nursing Providers/Nurse Practitioner, Family",August 2026
+50,Nurse Practitioner,286770,2026-10-30,363LG0600X,"Physician Assistants & Advanced Practice Nursing Providers/Nurse Practitioner, Gerontology",August 2026
+50,Nurse Practitioner,286770,2026-10-30,363LN0000X,"Physician Assistants & Advanced Practice Nursing Providers/Nurse Practitioner, Neonatal",August 2026
+50,Nurse Practitioner,286770,2026-10-30,363LN0005X,"Physician Assistants & Advanced Practice Nursing Providers/Nurse Practitioner, Neonatal, Critical Care",August 2026
+50,Nurse Practitioner,286770,2026-10-30,363LP0200X,"Physician Assistants & Advanced Practice Nursing Providers/Nurse Practitioner, Pediatrics",August 2026
+50,Nurse Practitioner,286770,2026-10-30,363LP0222X,"Physician Assistants & Advanced Practice Nursing Providers/Nurse Practitioner, Pediatrics, Critical Care",August 2026
+50,Nurse Practitioner,286770,2026-10-30,363LP0808X,"Physician Assistants & Advanced Practice Nursing Providers/Nurse Practitioner, Psychiatric/Mental Health",August 2026
+50,Nurse Practitioner,286770,2026-10-30,363LP1700X,"Physician Assistants & Advanced Practice Nursing Providers/Nurse Practitioner, Perinatal",August 2026
+50,Nurse Practitioner,286770,2026-10-30,363LP2300X,"Physician Assistants & Advanced Practice Nursing Providers/Nurse Practitioner, Primary Care",August 2026
+50,Nurse Practitioner,286770,2026-10-30,363LS0200X,"Physician Assistants & Advanced Practice Nursing Providers/Nurse Practitioner, School",August 2026
+50,Nurse Practitioner,286770,2026-10-30,363LW0102X,"Physician Assistants & Advanced Practice Nursing Providers/Nurse Practitioner, Women’s Health",August 2026
+50,Nurse Practitioner,286770,2026-10-30,363LX0001X,"Physician Assistants & Advanced Practice Nursing Providers/Nurse Practitioner, Obstetrics & Gynecology",August 2026
+50,Nurse Practitioner,286770,2026-10-30,363LX0106X,"Physician Assistants & Advanced Practice Nursing Providers/Nurse Practitioner, Occupational Health",August 2026
+64,Audiologist,9308,2026-10-30,231H00000X,"Speech, Language and Hearing Service Providers/Audiologist",August 2026
+64,Audiologist,9308,2026-10-30,231HA2400X,"Speech, Language and Hearing Service Providers/Audiologist, Assistive Technology Practitioner",August 2026
+64,Audiologist,9308,2026-10-30,231HA2500X,"Speech, Language and Hearing Service Providers/Audiologist/Assistive Technology Supplier",August 2026
+65,Physical Therapist in Private Practice,97420,2026-10-30,225100000X,"Respiratory, Developmental, Rehabilitative & Restorative Service Providers/Physical Therapist",August 2026
+65,Physical Therapist in Private Practice,97420,2026-10-30,2251C2600X,"Respiratory, Developmental, Rehabilitative & Restorative Service Providers/Physical Therapist, Cardiopulmonary",August 2026
+65,Physical Therapist in Private Practice,97420,2026-10-30,2251E1200X,"Respiratory, Developmental, Rehabilitative & Restorative Service Providers/Physical Therapist, Ergonomics",August 2026
+65,Physical Therapist in Private Practice,97420,2026-10-30,2251E1300X,"Respiratory, Developmental, Rehabilitative & Restorative Service Providers/Physical Therapist, Electrophysiology, Clinical",August 2026
+65,Physical Therapist in Private Practice,97420,2026-10-30,2251G0304X,"Respiratory, Developmental, Rehabilitative & Restorative Service Providers/Physical Therapist, Geriatrics",August 2026
+65,Physical Therapist in Private Practice,97420,2026-10-30,2251H1200X,"Respiratory, Developmental, Rehabilitative & Restorative Service Providers/Physical Therapist, Hand",August 2026
+65,Physical Therapist in Private Practice,97420,2026-10-30,2251H1300X,"Respiratory, Developmental, Rehabilitative & Restorative Service Providers/Physical Therapist, Human Factors",August 2026
+65,Physical Therapist in Private Practice,97420,2026-10-30,2251N0400X,"Respiratory, Developmental, Rehabilitative & Restorative Service Providers/Physical Therapist, Neurology",August 2026
+65,Physical Therapist in Private Practice,97420,2026-10-30,2251P0200X,"Respiratory, Developmental, Rehabilitative & Restorative Service Providers/Physical Therapist, Pediatrics",August 2026
+65,Physical Therapist in Private Practice,97420,2026-10-30,2251S0007X,"Respiratory, Rehabilitative & Restorative Service Providers/Physical Therapist, Sports",August 2026
+65,Physical Therapist in Private Practice,97420,2026-10-30,2251X0800X,"Respiratory, Developmental, Rehabilitative & Restorative Service Providers/Physical Therapist, Orthopedic",August 2026
+66,Rheumatology,5577,2026-10-30,207RR0500X,"Allopathic & Osteopathic Physicians/Internal Medicine, Rheumatology",August 2026
+67,Occupational Therapist in Private Practice,17916,2026-10-30,225X00000X,"Respiratory, Developmental, Rehabilitative & Restorative Service Providers/Occupational Therapist",August 2026
+67,Occupational Therapist in Private Practice,17916,2026-10-30,225XE0001X,"Respiratory, Developmental, Rehabilitative & Restorative Service Providers/Occupational Therapist, Environmental Modification",August 2026
+67,Occupational Therapist in Private Practice,17916,2026-10-30,225XE1200X,"Respiratory, Developmental, Rehabilitative & Restorative Service Providers/Occupational Therapist, Ergonomics",August 2026
+67,Occupational Therapist in Private Practice,17916,2026-10-30,225XF0002X,"Respiratory, Developmental, Rehabilitative & Restorative Service Providers/Occupational Therapist, Feeding, Eating &Swallowing",August 2026
+67,Occupational Therapist in Private Practice,17916,2026-10-30,225XG0600X,"Respiratory, Developmental, Rehabilitative & Restorative Service Providers/Occupational Therapist, Gerontology",August 2026
+67,Occupational Therapist in Private Practice,17916,2026-10-30,225XH1200X,"Respiratory, Developmental, Rehabilitative & Restorative Service Providers/Occupational Therapist, Hand",August 2026
+67,Occupational Therapist in Private Practice,17916,2026-10-30,225XH1300X,"Respiratory, Developmental, Rehabilitative & Restorative Service Providers/Occupational Therapist, Human Factors",August 2026
+67,Occupational Therapist in Private Practice,17916,2026-10-30,225XL0004X,"Respiratory, Developmental, Rehabilitative & Restorative Service Providers/Occupational Therapist, Low Vision",August 2026
+67,Occupational Therapist in Private Practice,17916,2026-10-30,225XM0800X,"Respiratory, Developmental, Rehabilitative & Restorative Service Providers/Occupational Therapist, Mental Health",August 2026
+67,Occupational Therapist in Private Practice,17916,2026-10-30,225XN1300X,"Respiratory, Developmental, Rehabilitative & Restorative Service Providers/Occupational Therapist, Neurorehabilitation",August 2026
+67,Occupational Therapist in Private Practice,17916,2026-10-30,225XP0019X,"Respiratory, Developmental, Rehabilitative & Restorative Service Providers/Occupational Therapist, Physical Rehabilitation",August 2026
+67,Occupational Therapist in Private Practice,17916,2026-10-30,225XP0200X,"Respiratory, Developmental, Rehabilitative & Restorative Service Providers/Occupational Therapist, Pediatrics",August 2026
+67,Occupational Therapist in Private Practice,17916,2026-10-30,225XR0403X,"Respiratory, Developmental, Rehabilitative & Restorative Service Providers/Occupational Therapist, Driving and Community Mobility",August 2026
+71,Registered Dietitian or Nutrition Professional,6971,2026-10-30,133V00000X,"Dietary & Nutritional Service Providers/Dietician, Registered",August 2026
+71,Registered Dietitian or Nutrition Professional,6971,2026-10-30,133VN1004X,"Dietary & Nutritional Service Providers/Dietician, Registered, Nutrition, Pediatric",August 2026
+71,Registered Dietitian or Nutrition Professional,6971,2026-10-30,133VN1005X,"Dietary & Nutritional Service Providers/Dietician, Registered, Nutrition, Renal",August 2026
+71,Registered Dietitian or Nutrition Professional,6971,2026-10-30,133VN1006X,"Dietary & Nutritional Service Providers/Dietician, Registered, Nutrition, Metabolic",August 2026
+71,Registered Dietitian or Nutrition Professional,6971,2026-10-30,133VN1101X,"Dietary & Nutritional Service Providers/Dietician, Registered, Nutrition, Gerontological",August 2026
+71,Registered Dietitian or Nutrition Professional,6971,2026-10-30,133VN1201X,"Dietary & Nutritional Service Providers/Dietician, Registered, Nutrition, Obesity and Weight Management",August 2026
+71,Registered Dietitian or Nutrition Professional,6971,2026-10-30,133VN1301X,"Dietary & Nutritional Service Providers/Dietician, Registered, Nutrition, Oncology",August 2026
+71,Registered Dietitian or Nutrition Professional,6971,2026-10-30,133VN1401X,"Dietary & Nutritional Service Providers/Dietician, Registered, Nutrition, Pediatric Critical Care",August 2026
+71,Registered Dietitian or Nutrition Professional,6971,2026-10-30,133VN1501X,"Dietary & Nutritional Service Providers/Dietician, Registered, Nutrition, Sports Dietetics",August 2026
+72,Pain Management,3215,2026-10-30,208VP0000X,"Allopathic & Osteopathic Physicians/Pain Medicine, Pain Medicine",August 2026
+76,Peripheral Vascular Disease,50,2026-10-30,2086S0129X,"Allopathic & Osteopathic Physicians/Surgery, Vascular Surgery",August 2026
+77,Vascular Surgery,4268,2026-10-30,2086S0129X,"Allopathic & Osteopathic Physicians/Surgery, Vascular Surgery",August 2026
+78,Cardiac Surgery,1265,2026-10-30,208G00000X,Allopathic & Osteopathic Physicians/Thoracic Surgery (Cardiothoracic Vascular Surgery),August 2026
+79,Addiction Medicine,547,2026-10-30,207L00000X,"Allopathic & Osteopathic Physicians/Anesthesiology, Addiction Medicine",August 2026
+79,Addiction Medicine,547,2026-10-30,207QA0401X,"Allopathic & Osteopathic Physicians/Family Medicine, Addiction Medicine",August 2026
+79,Addiction Medicine,547,2026-10-30,207RA0401X,"Allopathic & Osteopathic Physicians/Internal Medicine, Addiction Medicine",August 2026
+79,Addiction Medicine,547,2026-10-30,2084A0401X,"Allopathic & Osteopathic Physicians/Psychiatry & Neurology, Addiction Medicine",August 2026
+80,Licensed Clinical Social Worker,72529,2026-10-30,1041C0700X,"Behavioral Health & Social Service Providers/Social Worker, Clinical",August 2026
+81,Critical Care (Intensivists),6313,2026-10-30,207RC0200X,"Allopathic & Osteopathic Physicians/Internal Medicine, Critical Care Medicine",August 2026
+82,Hematology,1116,2026-10-30,207RH0000X,"Allopathic & Osteopathic Physicians/Internal Medicine, Hematology",August 2026
+83,Hematology-Oncology,10526,2026-10-30,207RH0003X,"Allopathic & Osteopathic Physicians/Internal Medicine, Hematology & Oncology",August 2026
+84,Preventive Medicine,532,2026-10-30,2083A0100X,"Allopathic & Osteopathic Physicians/Preventive Medicine, Aerospace Medicine",August 2026
+84,Preventive Medicine,532,2026-10-30,2083A0300X,Allopathic & Osteopathic Physicians/Preventive Medicine/Addiction Medicine,August 2026
+84,Preventive Medicine,532,2026-10-30,2083B0002X,Allopathic & Osteopathic Physicians/Preventive Medicine/Obesity Medicine,August 2026
+84,Preventive Medicine,532,2026-10-30,2083C0008X,Allopathic & Osteopathic Physicians/Preventive Medicine/Clinical Informatics,August 2026
+84,Preventive Medicine,532,2026-10-30,2083P0011X,"Allopathic & Osteopathic Physicians/Preventive Medicine, Undersea and Hyperbaric Medicine",August 2026
+84,Preventive Medicine,532,2026-10-30,2083P0500X,"Allopathic & Osteopathic Physicians/Preventive Medicine, Preventive Medicine/Occupational Environmental Medicine",August 2026
+84,Preventive Medicine,532,2026-10-30,2083P0901X,"Allopathic & Osteopathic Physicians/Preventive Medicine, Public Health & General Preventive Medicine",August 2026
+84,Preventive Medicine,532,2026-10-30,2083S0010X,"Allopathic & Osteopathic Physicians/Preventive Medicine, Sports Medicine",August 2026
+84,Preventive Medicine,532,2026-10-30,2083T0002X,"Allopathic & Osteopathic Physicians/Preventive Medicine, Medical Toxicology",August 2026
+84,Preventive Medicine,532,2026-10-30,2083X0100X,"Allopathic & Osteopathic Physicians/Preventive Medicine, Occupational Medicine",August 2026
+85,Maxillofacial Surgery,746,2026-10-30,204E00000X,Allopathic & Osteopathic Physicians/Oral and Maxillofacial Surgery,August 2026
+86,Neuropsychiatry,334,2026-10-30,2084A0401X,Allopathic & Osteopathic Physicians/ Psychiatry & Neurology,August 2026
+86,Neuropsychiatry,334,2026-10-30,2084B0002X,"Allopathic & Osteopathic Physicians/ Psychiatry & Neurology, Bariatric Medicine",August 2026
+86,Neuropsychiatry,334,2026-10-30,2084B0040X,"Allopathic & Osteopathic Physicians/ Psychiatry & Neurology, Behavioral Neurology & Neuropsychiatry",August 2026
+86,Neuropsychiatry,334,2026-10-30,2084D0003X,"Allopathic & Osteopathic Physicians/ Psychiatry & Neurology, Diagnostic Neuroimaging",August 2026
+86,Neuropsychiatry,334,2026-10-30,2084F0202X,"Allopathic & Osteopathic Physicians/ Psychiatry & Neurology, Forensic Psychiatry",August 2026
+86,Neuropsychiatry,334,2026-10-30,2084H0002X,"Allopathic & Osteopathic Physicians/ Psychiatry & Neurology, Hospice & Palliative Medicine",August 2026
+86,Neuropsychiatry,334,2026-10-30,2084N0008X,"Allopathic & Osteopathic Physicians/ Psychiatry & Neurology, Neuromuscular Medicine",August 2026
+86,Neuropsychiatry,334,2026-10-30,2084N0400X,"Allopathic & Osteopathic Physicians/ Psychiatry & Neurology, Neurology",August 2026
+86,Neuropsychiatry,334,2026-10-30,2084N0402X,"Allopathic & Osteopathic Physicians/ Psychiatry & Neurology, Neurology with Special Qualifications in Child Neurology",August 2026
+86,Neuropsychiatry,334,2026-10-30,2084N0600X,"Allopathic & Osteopathic Physicians/ Psychiatry & Neurology, Clinical Neurophysiology",August 2026
+86,Neuropsychiatry,334,2026-10-30,2084P0005X,"Allopathic & Osteopathic Physicians/ Psychiatry & Neurology, Neurodevelopmental Disabilities",August 2026
+86,Neuropsychiatry,334,2026-10-30,2084P0015X,"Allopathic & Osteopathic Physicians/ Psychiatry & Neurology, Psychosomatic Medicine",August 2026
+86,Neuropsychiatry,334,2026-10-30,2084P0800X,"Allopathic & Osteopathic Physicians/ Psychiatry & Neurology, Psychiatry",August 2026
+86,Neuropsychiatry,334,2026-10-30,2084P0802X,"Allopathic & Osteopathic Physicians/ Psychiatry & Neurology, Addiction Psychiatry",August 2026
+86,Neuropsychiatry,334,2026-10-30,2084P0804X,"Allopathic & Osteopathic Physicians/ Psychiatry & Neurology, Child & Adolescent Psychiatry",August 2026
+86,Neuropsychiatry,334,2026-10-30,2084P0805X,"Allopathic & Osteopathic Physicians/ Psychiatry & Neurology, Geriatric Psychiatry",August 2026
+86,Neuropsychiatry,334,2026-10-30,2084P2900X,"Allopathic & Osteopathic Physicians/ Psychiatry & Neurology, Pain Medicine",August 2026
+86,Neuropsychiatry,334,2026-10-30,2084S0010X,"Allopathic & Osteopathic Physicians/ Psychiatry & Neurology, Sports Medicine",August 2026
+86,Neuropsychiatry,334,2026-10-30,2084S0012X,"Allopathic & Osteopathic Physicians/ Psychiatry & Neurology, Sleep Medicine",August 2026
+86,Neuropsychiatry,334,2026-10-30,2084V0102X,"Allopathic & Osteopathic Physicians/ Psychiatry & Neurology, Vascular Neurology",August 2026
+89,Certified Clinical Nurse Specialist,1680,2026-10-30,364S00000X,Physician Assistants & Advanced Practice Nursing Providers/Clinical Nurse Specialist,August 2026
+89,Certified Clinical Nurse Specialist,1680,2026-10-30,364SA2100X,"Physician Assistants & Advanced Practice Nursing Providers/Clinical Nurse Specialist, Acute Care",August 2026
+89,Certified Clinical Nurse Specialist,1680,2026-10-30,364SA2200X,"Physician Assistants & Advanced Practice Nursing Providers/Clinical Nurse Specialist, Adult Health",August 2026
+89,Certified Clinical Nurse Specialist,1680,2026-10-30,364SC0200X,"Physician Assistants & Advanced Practice Nursing Providers/Clinical Nurse Specialist, Critical Care Medicine",August 2026
+89,Certified Clinical Nurse Specialist,1680,2026-10-30,364SC1501X,"Physician Assistants & Advanced Practice Nursing Providers/Clinical Nurse Specialist, Community Health/Public Health",August 2026
+89,Certified Clinical Nurse Specialist,1680,2026-10-30,364SC2300X,"Physician Assistants & Advanced Practice Nursing Providers/Clinical Nurse Specialist, Chronic Care",August 2026
+89,Certified Clinical Nurse Specialist,1680,2026-10-30,364SE0003X,"Physician Assistants & Advanced Practice Nursing Providers/Clinical Nurse Specialist, Emergency",August 2026
+89,Certified Clinical Nurse Specialist,1680,2026-10-30,364SE1400X,"Physician Assistants & Advanced Practice Nursing Providers/Clinical Nurse Specialist, Ethics",August 2026
+89,Certified Clinical Nurse Specialist,1680,2026-10-30,364SF0001X,"Physician Assistants & Advanced Practice Nursing Providers/Clinical Nurse Specialist, Family Health",August 2026
+89,Certified Clinical Nurse Specialist,1680,2026-10-30,364SG0600X,"Physician Assistants & Advanced Practice Nursing Providers/Clinical Nurse Specialist, Gerontology",August 2026
+89,Certified Clinical Nurse Specialist,1680,2026-10-30,364SH0200X,"Physician Assistants & Advanced Practice Nursing Providers/Clinical Nurse Specialist, Home Health",August 2026
+89,Certified Clinical Nurse Specialist,1680,2026-10-30,364SH1100X,"Physician Assistants & Advanced Practice Nursing Providers/Clinical Nurse Specialist, Holistic",August 2026
+89,Certified Clinical Nurse Specialist,1680,2026-10-30,364SI0800X,"Physician Assistants & Advanced Practice Nursing Providers/Clinical Nurse Specialist, Informatics",August 2026
+89,Certified Clinical Nurse Specialist,1680,2026-10-30,364SL0600X,"Physician Assistants & Advanced Practice Nursing Providers/Clinical Nurse Specialist, Long-term Care",August 2026
+89,Certified Clinical Nurse Specialist,1680,2026-10-30,364SM0705X,"Physician Assistants & Advanced Practice Nursing Providers/Clinical Nurse Specialist, Medical-Surgical",August 2026
+89,Certified Clinical Nurse Specialist,1680,2026-10-30,364SN0000X,"Physician Assistants & Advanced Practice Nursing Providers/Clinical Nurse Specialist, Neonatal",August 2026
+89,Certified Clinical Nurse Specialist,1680,2026-10-30,364SN0800X,"Physician Assistants & Advanced Practice Nursing Providers/Clinical Nurse Specialist, Neuroscience",August 2026
+89,Certified Clinical Nurse Specialist,1680,2026-10-30,364SP0200X,"Physician Assistants & Advanced Practice Nursing Providers/Clinical Nurse Specialist, Pediatrics",August 2026
+89,Certified Clinical Nurse Specialist,1680,2026-10-30,364SP0807X,"Physician Assistants & Advanced Practice Nursing Providers/Clinical Nurse Specialist, Psychiatric/Mental Health, Child & Adolescent",August 2026
+89,Certified Clinical Nurse Specialist,1680,2026-10-30,364SP0808X,"Physician Assistants & Advanced Practice Nursing Providers/Clinical Nurse Specialist, Psychiatric/Mental Health",August 2026
+89,Certified Clinical Nurse Specialist,1680,2026-10-30,364SP0809X,"Physician Assistants & Advanced Practice Nursing Providers/Clinical Nurse Specialist, Psychiatric/Mental Health, Adult",August 2026
+89,Certified Clinical Nurse Specialist,1680,2026-10-30,364SP0810X,"Physician Assistants & Advanced Practice Nursing Providers/Clinical Nurse Specialist, Psychiatric/Mental Health, Child & Family",August 2026
+89,Certified Clinical Nurse Specialist,1680,2026-10-30,364SP0811X,"Physician Assistants & Advanced Practice Nursing Providers/Clinical Nurse Specialist, Psychiatric/Mental Health, Chronically Ill",August 2026
+89,Certified Clinical Nurse Specialist,1680,2026-10-30,364SP0812X,"Physician Assistants & Advanced Practice Nursing Providers/Clinical Nurse Specialist, Psychiatric/Mental Health, Community",August 2026
+89,Certified Clinical Nurse Specialist,1680,2026-10-30,364SP0813X,"Physician Assistants & Advanced Practice Nursing Providers/Clinical Nurse Specialist, Psychiatric/Mental Health, Geropsychiatric",August 2026
+89,Certified Clinical Nurse Specialist,1680,2026-10-30,364SP1700X,"Physician Assistants & Advanced Practice Nursing Providers/Clinical Nurse Specialist, Perinatal",August 2026
+89,Certified Clinical Nurse Specialist,1680,2026-10-30,364SP2800X,"Physician Assistants & Advanced Practice Nursing Providers/Clinical Nurse Specialist, Perioperative",August 2026
+89,Certified Clinical Nurse Specialist,1680,2026-10-30,364SR0400X,"Physician Assistants & Advanced Practice Nursing Providers/Clinical Nurse Specialist, Rehabilitation",August 2026
+89,Certified Clinical Nurse Specialist,1680,2026-10-30,364SS0200X,"Physician Assistants & Advanced Practice Nursing Providers/Clinical Nurse Specialist, School",August 2026
+89,Certified Clinical Nurse Specialist,1680,2026-10-30,364ST0500X,"Physician Assistants & Advanced Practice Nursing Providers/Clinical Nurse Specialist, Transplantation",August 2026
+89,Certified Clinical Nurse Specialist,1680,2026-10-30,364SW0102X,"Physician Assistants & Advanced Practice Nursing Providers/Clinical Nurse Specialist, Women’s Health",August 2026
+89,Certified Clinical Nurse Specialist,1680,2026-10-30,364SX0106X,"Physician Assistants & Advanced Practice Nursing Providers/Clinical Nurse Specialist, Occupational Health",August 2026
+89,Certified Clinical Nurse Specialist,1680,2026-10-30,364SX0200X,"Physician Assistants & Advanced Practice Nursing Providers/Clinical Nurse Specialist, Oncology",August 2026
+89,Certified Clinical Nurse Specialist,1680,2026-10-30,364SX0204X,"Physician Assistants & Advanced Practice Nursing Providers/Clinical Nurse Specialist, Oncology, Pediatrics",August 2026
+90,Medical Oncology,4405,2026-10-30,207RX0202X,"Allopathic & Osteopathic Physicians/Internal Medicine, Medical Oncology",August 2026
+91,Surgical Oncology,1457,2026-10-30,2086X0206X,"Allopathic & Osteopathic Physicians/Surgery, Surgical Oncology",August 2026
+92,Radiation Oncology,5447,2026-10-30,2085R0001X,"Allopathic & Osteopathic Physicians/Radiology, Radiation Oncology",August 2026
+93,Emergency Medicine,46657,2026-10-30,146E00000X,Allopathic & Osteopathic Physicians/Emergency Medicine/Community Paramedic,August 2026
+93,Emergency Medicine,46657,2026-10-30,207P00000X,Allopathic & Osteopathic Physicians/Emergency Medicine,August 2026
+93,Emergency Medicine,46657,2026-10-30,207PE0004X,"Allopathic & Osteopathic Physicians/Emergency Medicine, Emergency Medical Services",August 2026
+93,Emergency Medicine,46657,2026-10-30,207PE0005X,"Allopathic & Osteopathic Physicians/Emergency Medicine, Undersea and Hyperbaric Medicine",August 2026
+93,Emergency Medicine,46657,2026-10-30,207PH0002X,"Allopathic & Osteopathic Physicians/Emergency Medicine, Hospice and Palliative Medicine",August 2026
+93,Emergency Medicine,46657,2026-10-30,207PP0204X,"Allopathic & Osteopathic Physicians/Emergency Medicine, Pediatric Emergency Medicine",August 2026
+93,Emergency Medicine,46657,2026-10-30,207PS0010X,"Allopathic & Osteopathic Physicians/Emergency Medicine, Sports Medicine",August 2026
+93,Emergency Medicine,46657,2026-10-30,207PT0002X,"Allopathic & Osteopathic Physicians/Emergency Medicine, Medical Toxicology",August 2026
+94,Interventional Radiology,3308,2026-10-30,2085H0002X,Hospice & Palliative Medicine,August 2026
+94,Interventional Radiology,3308,2026-10-30,2085R0204X,"Allopathic & Osteopathic Physicians/Radiology, Vascular and Interventional Radiology",August 2026
+97,Physician Assistant,140206,2026-10-30,363A00000X,Physician Assistants & Advanced Practice Nursing Providers/Physician Assistant,August 2026
+97,Physician Assistant,140206,2026-10-30,363AM0700X,"Physician Assistants & Advanced Practice Nursing Providers/Physician Assistant, Medical",August 2026
+97,Physician Assistant,140206,2026-10-30,363AS0400X,"Physician Assistants & Advanced Practice Nursing Providers/Physician Assistant, Surgical",August 2026
+98,Gynecological Oncology,1187,2026-10-30,207VX0201X,"Allopathic & Osteopathic Physicians/Obstetrics & Gynecology, Gynecologic Oncology",August 2026
+C0,Sleep Medicine,1142,2026-10-30,207QS1201X,"Allopathic & Osteopathic Physicians/Family Medicine, Sleep Medicine",August 2026
+C0,Sleep Medicine,1142,2026-10-30,207RS0012X,"Allopathic & Osteopathic Physicians/Internal Medicine, Sleep Medicine",August 2026
+C0,Sleep Medicine,1142,2026-10-30,207YS0012X,Allopathic & Osteopathic Physicians/Otolaryngology/Sleep Medicine,August 2026
+C0,Sleep Medicine,1142,2026-10-30,2080S0012X,"Allopathic & Osteopathic Physicians/Pediatrics, Sleep Medicine",August 2026
+C0,Sleep Medicine,1142,2026-10-30,2084S0012X,"Allopathic & Osteopathic Physicians/ Psychiatry & Neurology, Sleep Medicine",August 2026
+C0,Sleep Medicine,1142,2026-10-30,261QS1200X,Allopathic & Osteopathic Physicians/Ambulatory Health Care Facilities/Sleep Disorder Diagnostic,August 2026
+C3,Interventional Cardiology,5311,2026-10-30,207RI0011X,"Allopathic & Osteopathic Physicians/Internal Medicine, Interventional Cardiology",August 2026
+C5,Dentist,1372,2026-10-30,122300000X,Dental Providers/Dentist,August 2026
+C5,Dentist,1372,2026-10-30,1223G0001X,Dental Providers/Dentist/General Practice,August 2026
+C6,Hospitalist,24559,2026-10-30,208M00000X,Allopathic & Osteopathic Physicians/Hospitalist,August 2026
+C7,Advanced Heart Failure and Transplant Cardiology,1002,2026-10-30,207RA0001X,Allopathic & Osteopathic Physicians/Advanced Heart Failure and Transplant Cardiology,August 2026
+C8,Medical Toxicology,45,2026-10-30,207PT0002X,"Allopathic & Osteopathic Physicians/Emergency Medicine, Medical Toxicology",August 2026
+C9,Hematopoietic Cell Transplantation and Cellular Therapy,165,2026-10-30,,,August 2026
+D3,Medical Genetics and Genomics,348,2026-10-30,207SG0201X,Allopathic & Osteopathic Physicians/Clinical Genetics,August 2026
+D3,Medical Genetics and Genomics,348,2026-10-30,207SG0202X,"Allopathic & Osteopathic Physicians, Medical Genetics/Clinical Biochemical Genetics",August 2026
+D3,Medical Genetics and Genomics,348,2026-10-30,207SG0203X,Allopathic & Osteopathic Physicians/ Medical Genetics/Clinical Molecular Genetics,August 2026
+D3,Medical Genetics and Genomics,348,2026-10-30,207SG0205X,Allopathic & Osteopathic Physicians/Medical Genetics/Ph.D. Medical Genetics,August 2026
+D3,Medical Genetics and Genomics,348,2026-10-30,207SM0001X,Allopathic & Osteopathic Physicians/Medical Genetics/Molecular Genetic Pathology,August 2026
+D4,Undersea and Hyperbaric Medicine,136,2026-10-30,207PE0005X,Allopathic & Osteopathic Physicians/Undersea and Hyperbaric Medicine,August 2026
+D7,Micrographic Dermatologic Surgery,586,2026-10-30,207ND0101X,"Allopathic & Osteopathic Physicians, Dermatology, MOHS-Micrographic Surgery",August 2026
+D8,Adult Congenital Heart Disease,82,2026-10-30,207RA0002X,"Allopathic & Osteopathic Physicians, Internal Medicine",August 2026
+E1,Marriage and Family Therapist,10624,2026-10-30,106H00000X,Behavioral Health & Social Service Providers/Marriage and Family Therapist,August 2026
+E2,Mental Health Counselor,53162,2026-10-30,101YM0800X,Behavioral Health & Social Service Providers/Counselor,August 2026
+E2,Mental Health Counselor,53162,2026-10-30,101YP2500X,Behavioral Health & Social Service Providers/Counselor,August 2026
