@@ -1,0 +1,40 @@
+health_system_name,domain,state,medicare_physicians,smtp_domain_status,address_pattern_type,reference_url
+Mass General Brigham,massgeneralbrigham.org,,5140,catch_all,,https://doctor-email-list.com/health-system-email-formats
+University of California Health,universityofcalifornia.edu,,4819,unconfirmed,,https://doctor-email-list.com/health-system-email-formats
+Northwell Health,northwell.edu,,4632,catch_all,,https://doctor-email-list.com/health-system-email-formats
+Mayo Clinic,mayoclinic.org,,3946,unconfirmed,,https://doctor-email-list.com/health-system-email-formats
+Cleveland Clinic,clevelandclinic.org,,3822,unconfirmed,,https://doctor-email-list.com/health-system-email-formats
+Kaiser Permanente,kaiserpermanente.org,,3794,catch_all,,https://doctor-email-list.com/health-system-email-formats
+NYU Langone Health,nyu.edu,,3314,catch_all,,https://doctor-email-list.com/health-system-email-formats
+Providence,providence.org,,3308,catch_all,,https://doctor-email-list.com/health-system-email-formats
+Mount Sinai Health System,mssm.edu,,2374,locked,first.last,https://doctor-email-list.com/health-system-email-formats/mount-sinai
+UPMC,upmc.com,,2312,catch_all,,https://doctor-email-list.com/health-system-email-formats
+MedStar Health,medstarhealth.org,,2301,unconfirmed,,https://doctor-email-list.com/health-system-email-formats
+Emory Healthcare,emoryhealthcare.org,,2159,locked,first.last,https://doctor-email-list.com/health-system-email-formats/emory-healthcare
+Duke Health,dukehealth.org,,2109,catch_all,,https://doctor-email-list.com/health-system-email-formats
+Allina Health,allinahealth.org,,2091,locked,first.last,https://doctor-email-list.com/health-system-email-formats/allina-health
+Penn Medicine,pennmedicine.org,,2077,unconfirmed,,https://doctor-email-list.com/health-system-email-formats
+Henry Ford Health,henryford.com,,2030,unconfirmed,,https://doctor-email-list.com/health-system-email-formats
+Sutter Health,sutterhealth.org,,2027,locked,first.last,https://doctor-email-list.com/health-system-email-formats/sutter-health
+University of Michigan Health,umich.edu,,2008,locked,first.last,https://doctor-email-list.com/health-system-email-formats/university-of-michigan-health
+Banner Health,bannerhealth.com,,1992,locked,first.last,https://doctor-email-list.com/health-system-email-formats/banner-health
+Stanford Health Care,stanfordhealthcare.org,,1978,unconfirmed,,https://doctor-email-list.com/health-system-email-formats
+Texas Health Resources,texashealth.org,,1971,unconfirmed,,https://doctor-email-list.com/health-system-email-formats
+Endeavor Health,endeavorhealth.org,,1844,locked,first.last,https://doctor-email-list.com/health-system-email-formats/endeavor-health
+Advocate Health,advocatehealth.com,,1824,catch_all,,https://doctor-email-list.com/health-system-email-formats
+Vanderbilt University Medical Center,vumc.org,,1724,locked,first.last,https://doctor-email-list.com/health-system-email-formats/vanderbilt-university-medical-center
+CU Anschutz,cuanschutz.edu,,1716,locked,first.last,https://doctor-email-list.com/health-system-email-formats/cu-anschutz
+Wellstar Health System,wellstar.org,,1685,locked,first.last,https://doctor-email-list.com/health-system-email-formats/wellstar-health-system
+OhioHealth,ohiohealth.com,,1663,locked,first.last,https://doctor-email-list.com/health-system-email-formats/ohiohealth
+Montefiore Health System,montefiorehealthsystem.org,,1601,unconfirmed,,https://doctor-email-list.com/health-system-email-formats
+UCSF Health,ucsf.edu,,1587,locked,first.last,https://doctor-email-list.com/health-system-email-formats/ucsf-health
+Mercy,mercy.net,,1581,catch_all,,https://doctor-email-list.com/health-system-email-formats
+RWJBarnabas Health,rwjbh.org,,1565,catch_all,,https://doctor-email-list.com/health-system-email-formats
+Columbia University Irving Medical Center,columbia.edu,,1563,unconfirmed,,https://doctor-email-list.com/health-system-email-formats
+Hackensack Meridian Health,hackensackmeridianhealth.org,,1539,unconfirmed,,https://doctor-email-list.com/health-system-email-formats
+Orlando Health,orlandohealth.com,,1381,locked,first.last,https://doctor-email-list.com/health-system-email-formats
+University Hospitals,uhhospitals.org,,1288,locked,first.last,https://doctor-email-list.com/health-system-email-formats
+MaineHealth,mainehealth.org,,1270,catch_all,,https://doctor-email-list.com/health-system-email-formats
+Ascension,ascension.org,,1262,unconfirmed,,https://doctor-email-list.com/health-system-email-formats
+Novant Health,novanthealth.org,,1247,locked,flast,https://doctor-email-list.com/health-system-email-formats
+UT Southwestern Medical Center,utsouthwestern.edu,,1072,locked,first.last,https://doctor-email-list.com/health-system-email-formats

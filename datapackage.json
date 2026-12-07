@@ -1,0 +1,38 @@
+{
+  "name": "us-physicians-by-specialty",
+  "title": "US Medicare Physician Supply, NUCC Taxonomy Crosswalk & Health System Domain Benchmark (2026)",
+  "homepage": "https://doctor-email-list.com/reports/us-physician-shortage-2026",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0"
+    }
+  ],
+  "resources": [
+    {
+      "name": "us-physician-shortage-by-state-2026",
+      "path": "data/us-physician-shortage-by-state-2026.csv",
+      "format": "csv"
+    },
+    {
+      "name": "doctors-per-capita-by-state-2026",
+      "path": "data/doctors-per-capita-by-state-2026.csv",
+      "format": "csv"
+    },
+    {
+      "name": "medicare-specialty-nucc-taxonomy-crosswalk-2026",
+      "path": "data/medicare-specialty-nucc-taxonomy-crosswalk-2026.csv",
+      "format": "csv"
+    },
+    {
+      "name": "medicare-clinicians-by-specialty-2026",
+      "path": "data/medicare-clinicians-by-specialty-2026.csv",
+      "format": "csv"
+    },
+    {
+      "name": "health-system-email-domain-benchmark-2026",
+      "path": "data/health-system-email-domain-benchmark-2026.csv",
+      "format": "csv"
+    }
+  ]
+}

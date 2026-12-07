@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+title: "US Medicare Physician Supply, NUCC Taxonomy Crosswalk & Health System Domain Benchmark (2026)"
+message: "If you use these aggregate tables in research, journalism, or software, please cite this repository and the source reports."
+type: dataset
+authors:
+  - given-names: Ryan
+    family-names: Doyle
+    affiliation: Doctor Email List
+date-released: "2026-12-07"
+url: "https://doctor-email-list.com/reports/us-physician-shortage-2026"
+repository-code: "https://github.com/rdoyle99/us-physicians-by-specialty"
+license: CC-BY-4.0
+keywords:
+  - healthcare workforce
+  - medicare physicians
+  - npi
+  - nucc taxonomy
+  - physician shortage
