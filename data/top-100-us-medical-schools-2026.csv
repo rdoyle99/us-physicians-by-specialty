@@ -1,0 +1,101 @@
+rank,medical_school,degree_type,active_medicare_physicians,share_of_named_pct,primary_care_physicians,primary_care_pct,surgical_physicians,surgical_pct,medical_specialist_physicians,medical_specialist_pct,women_pct,telehealth_pct,median_graduation_year,top_specialty,top_specialty_physicians,top_practicing_state,top_practicing_state_physicians,top_practicing_state_share_pct,cms_source_modified
+1,Indiana University School of Medicine,MD,7315,1.66,1781,24.3,1595,21.8,3939,53.8,32.8,18.7,2005,Family Physicians,991,IN,3669,50.2,2026-10-30
+2,Wayne State University School of Medicine,MD,6943,1.58,1709,24.6,1570,22.6,3664,52.8,35,24.5,2004,Family Physicians,798,MI,3337,48.1,2026-10-30
+3,Philadelphia College of Osteopathic Medicine,DO,6885,1.57,2948,42.8,999,14.5,2938,42.7,38.6,27.9,2007,Family Physicians,1854,PA,2745,39.9,2026-10-30
+4,University of Minnesota Medical School,MD,5516,1.25,2015,36.5,1046,19,2455,44.5,40,27.3,2004,Family Physicians,1205,MN,3326,60.3,2026-10-30
+5,New York Medical College,MD,5404,1.23,1129,20.9,1221,22.6,3054,56.5,35.5,26.2,2002,Internal Medicine Physicians,703,NY,1438,26.6,2026-10-30
+6,Ohio State University College of Medicine,MD,5263,1.2,1271,24.1,1225,23.3,2767,52.6,31.8,23.9,2003,Family Physicians,671,OH,2047,38.9,2026-10-30
+7,"University of Illinois College of Medicine (Chicago, Peoria, Rockford, Urbana)",MD,5256,1.2,1410,26.8,1064,20.2,2782,52.9,33.3,23,2003,Family Physicians,656,IL,2083,39.6,2026-10-30
+8,Georgetown University School of Medicine,MD,4800,1.09,825,17.2,1469,30.6,2506,52.2,34,26.4,2002,Orthopedic Surgeons,487,CA,656,13.7,2026-10-30
+9,Medical College of Wisconsin,MD,4773,1.09,1182,24.8,983,20.6,2608,54.6,33.9,21.4,2005,Family Physicians,637,WI,1574,33,2026-10-30
+10,Jefferson Medical College of Thomas Jefferson University,MD,4698,1.07,1047,22.3,1280,27.2,2371,50.5,33.1,27.3,2001,Family Physicians,567,PA,1457,31,2026-10-30
+11,"Lake Erie College of Osteopathic Medicine, Erie",DO,4697,1.07,1904,40.5,588,12.5,2205,46.9,39.8,24.2,2013,Family Physicians,1060,PA,1100,23.4,2026-10-30
+12,University of Michigan Medical School,MD,4637,1.05,893,19.3,1299,28,2445,52.7,35.8,25.3,2001,Anesthesiologists,395,MI,1362,29.4,2026-10-30
+13,"University of Kansas School of Medicine (Kansas City, Wichita, Salina)",MD,4602,1.05,1519,33,975,21.2,2108,45.8,35,20.6,2004,Family Physicians,973,KS,1925,41.8,2026-10-30
+14,University of Texas Medical Branch at Galveston,MD,4598,1.05,1204,26.2,948,20.6,2446,53.2,33.3,21.3,2004,Family Physicians,602,TX,2924,63.6,2026-10-30
+15,New York College of Osteopathic Medicine of New York Institute of Technology,DO,4550,1.03,1716,37.7,550,12.1,2284,50.2,42.1,29.5,2007,Family Physicians,1018,NY,1963,43.1,2026-10-30
+16,Temple University School of Medicine,MD,4510,1.03,1012,22.4,1110,24.6,2388,52.9,33.7,26.6,2003,Internal Medicine Physicians,484,PA,1461,32.4,2026-10-30
+17,University of Texas Southwestern Medical School at Dallas,MD,4502,1.02,985,21.9,1135,25.2,2382,52.9,31.1,24.8,2003,Internal Medicine Physicians,464,TX,2508,55.7,2026-10-30
+18,University of Washington School of Medicine,MD,4486,1.02,1566,34.9,861,19.2,2059,45.9,43.8,25.8,2007,Family Physicians,939,WA,1648,36.7,2026-10-30
+19,Louisiana State University School of Medicine in New Orleans,MD,4449,1.01,1100,24.7,1084,24.4,2265,50.9,31.2,17.7,2003,Internal Medicine Physicians,547,LA,2493,56,2026-10-30
+20,Tufts University School of Medicine,MD,4398,1,1027,23.4,1037,23.6,2334,53.1,38.7,28.8,2005,Internal Medicine Physicians,556,MA,1115,25.4,2026-10-30
+21,Medical College of Georgia School of Medicine,MD,4379,1,1100,25.1,1118,25.5,2161,49.3,27.7,18.6,2002,Family Physicians,508,GA,2088,47.7,2026-10-30
+22,Baylor College of Medicine,MD,4245,0.97,704,16.6,1246,29.4,2295,54.1,35.2,24.2,2004,Internal Medicine Physicians,324,TX,1958,46.1,2026-10-30
+23,Harvard Medical School,MD,4205,0.96,672,16,1079,25.7,2454,58.4,39.4,34.4,2003,Internal Medicine Physicians,460,MA,1053,25,2026-10-30
+24,Michigan State University College of Osteopathic Medicine,DO,4180,0.95,1597,38.2,628,15,1955,46.8,40.6,24.9,2012,Family Physicians,1043,MI,2483,59.4,2026-10-30
+25,New York University School of Medicine,MD,4146,0.94,585,14.1,1030,24.8,2531,61,33.8,31.5,2001,Internal Medicine Physicians,430,NY,1306,31.5,2026-10-30
+26,Tulane University School of Medicine,MD,4110,0.93,780,19,1145,27.9,2185,53.2,34.5,22.1,2004,Internal Medicine Physicians,380,LA,638,15.5,2026-10-30
+27,Boston University School of Medicine,MD,4067,0.92,857,21.1,1043,25.6,2167,53.3,38,29.4,2004,Internal Medicine Physicians,489,MA,926,22.8,2026-10-30
+28,University of Alabama School of Medicine,MD,4014,0.91,1100,27.4,1065,26.5,1849,46.1,30.2,16.4,2003,Family Physicians,533,AL,2068,51.5,2026-10-30
+29,Albert Einstein College of Medicine of Yeshiva University,MD,4010,0.91,693,17.3,815,20.3,2502,62.4,36.6,31,2002,Internal Medicine Physicians,448,NY,1428,35.6,2026-10-30
+30,Loma Linda University School of Medicine,MD,3847,0.87,1201,31.2,765,19.9,1881,48.9,30,23.1,2004,Family Physicians,711,CA,1793,46.6,2026-10-30
+31,University of Texas Medical School at Houston,MD,3834,0.87,987,25.7,861,22.5,1986,51.8,32.9,23.1,2003,Family Physicians,539,TX,2367,61.7,2026-10-30
+32,University of Tennessee Health Science Center College of Medicine,MD,3797,0.86,1033,27.2,992,26.1,1772,46.7,27.7,16.1,2002,Internal Medicine Physicians,524,TN,1622,42.7,2026-10-30
+33,University of Cincinnati College of Medicine,MD,3783,0.86,966,25.5,861,22.8,1956,51.7,32.5,19.9,2003,Family Physicians,467,OH,1389,36.7,2026-10-30
+34,George Washington University School of Medicine,MD,3752,0.85,787,21,912,24.3,2053,54.7,41.7,27.3,2004,Internal Medicine Physicians,437,CA,691,18.4,2026-10-30
+35,Northwestern University Feinberg Medical School,MD,3716,0.85,595,16,1061,28.6,2060,55.4,34.3,29.9,2002,Internal Medicine Physicians,347,IL,846,22.8,2026-10-30
+36,"University of Miami, Lm Miller School of Medicine",MD,3650,0.83,708,19.4,899,24.6,2043,56,35.8,25.6,2003,Internal Medicine Physicians,429,FL,1659,45.5,2026-10-30
+37,University of Oklahoma College of Medicine,MD,3642,0.83,1018,28,898,24.7,1726,47.4,28.5,21.1,2004,Family Physicians,568,OK,1868,51.3,2026-10-30
+38,University of Maryland School of Medicine,MD,3641,0.83,919,25.2,823,22.6,1899,52.2,39.3,30.5,2003,Internal Medicine Physicians,459,MD,1202,33,2026-10-30
+39,University of Texas Medical School at San Antonio,MD,3635,0.83,959,26.4,850,23.4,1826,50.2,36.5,22,2004,Family Physicians,543,TX,2225,61.2,2026-10-30
+40,"University of Iowa, Rj & L Carver College of Medicine",MD,3598,0.82,1032,28.7,870,24.2,1696,47.1,34.5,19.5,2002,Family Physicians,703,IA,1165,32.4,2026-10-30
+41,University of Virginia School of Medicine,MD,3595,0.82,773,21.5,881,24.5,1941,54,33.6,25.5,2004,Family Physicians,400,VA,922,25.6,2026-10-30
+42,University of North Carolina at Chapel Hill School of Medicine,MD,3468,0.79,966,27.9,784,22.6,1718,49.5,39.4,24.8,2005,Family Physicians,468,NC,1692,48.8,2026-10-30
+43,Columbia University College of Physicians and Surgeons,MD,3467,0.79,399,11.5,1142,32.9,1926,55.6,35.4,30,2002,Orthopedic Surgeons,306,NY,846,24.4,2026-10-30
+44,University of Wisconsin School of Medicine,MD,3454,0.79,985,28.5,750,21.7,1719,49.8,41.1,24.1,2005,Family Physicians,590,WI,1455,42.1,2026-10-30
+45,Rutgers New Jersey Medical School,MD,3372,0.77,687,20.4,841,24.9,1844,54.7,33.3,24.5,2002,Internal Medicine Physicians,372,NJ,1372,40.7,2026-10-30
+46,University of Louisville School of Medicine,MD,3371,0.77,926,27.5,808,24,1637,48.6,34.3,16.8,2005,Family Physicians,440,KY,1452,43.1,2026-10-30
+47,"Loyola University of Chicago, Stritch School of Medicine",MD,3344,0.76,780,23.3,844,25.2,1720,51.4,37.7,26.5,2004,Family Physicians,373,IL,1008,30.1,2026-10-30
+48,State University of New York Downstate Medical Center,MD,3343,0.76,574,17.2,714,21.4,2055,61.5,33.3,27.7,2001,Internal Medicine Physicians,386,NY,1813,54.2,2026-10-30
+49,University of Pittsburgh School of Medicine,MD,3319,0.75,707,21.3,825,24.9,1787,53.8,36,26.9,2003,Internal Medicine Physicians,344,PA,931,28.1,2026-10-30
+50,Saint Louis University School of Medicine,MD,3287,0.75,878,26.7,787,23.9,1622,49.3,32,22,2004,Internal Medicine Physicians,388,MO,676,20.6,2026-10-30
+51,Medical University of South Carolina College of Medicine,MD,3264,0.74,870,26.7,779,23.9,1615,49.5,32.3,17.9,2004,Family Physicians,474,SC,1616,49.5,2026-10-30
+52,"University of California, Geffen School of Medicine",MD,3242,0.74,872,26.9,772,23.8,1598,49.3,37,32.1,2000,Internal Medicine Physicians,405,CA,2467,76.1,2026-10-30
+53,Texas Tech University Health Science Center School of Medicine,MD,3234,0.74,999,30.9,838,25.9,1397,43.2,33.4,19.3,2009,Family Physicians,590,TX,1992,61.6,2026-10-30
+54,University of Arkansas College of Medicine,MD,3205,0.73,1130,35.3,655,20.4,1420,44.3,27.9,16.2,2003,Family Physicians,707,AR,1855,57.9,2026-10-30
+55,"University of California, San Francisco School of Medicine",MD,3185,0.72,828,26,695,21.8,1662,52.2,44.5,30.2,2004,Internal Medicine Physicians,437,CA,2145,67.3,2026-10-30
+56,University of Florida College of Medicine,MD,3116,0.71,611,19.6,848,27.2,1657,53.2,37.2,22.5,2004,Family Physicians,311,FL,1415,45.4,2026-10-30
+57,Creighton University School of Medicine,MD,3058,0.7,714,23.3,761,24.9,1583,51.8,34.1,19.6,2005,Family Physicians,334,CA,393,12.9,2026-10-30
+58,"Virginia Commonwealth University, School of Medicine",MD,3058,0.7,818,26.7,702,23,1538,50.3,34.6,25.2,2003,Family Physicians,483,VA,992,32.4,2026-10-30
+59,Johns Hopkins University School of Medicine,MD,3048,0.69,405,13.3,901,29.6,1742,57.2,36.3,29.1,2003,Internal Medicine Physicians,254,MD,418,13.7,2026-10-30
+60,University of Mississippi School of Medicine,MD,3043,0.69,890,29.2,651,21.4,1502,49.4,27.6,12.2,2004,Family Physicians,455,MS,1611,52.9,2026-10-30
+61,Michigan State University College of Human Medicine,MD,3018,0.69,1078,35.7,611,20.2,1329,44,44.8,22.7,2009,Family Physicians,612,MI,1381,45.8,2026-10-30
+62,Perelman School of Medicine at the University of Pennsylvania,MD,3012,0.68,478,15.9,808,26.8,1726,57.3,36.5,29,2001,Internal Medicine Physicians,291,PA,651,21.6,2026-10-30
+63,Rush Medical College of Rush University,MD,3010,0.68,694,23.1,688,22.9,1628,54.1,41.6,27.2,2005,Family Physicians,319,IL,1151,38.2,2026-10-30
+64,Emory University School of Medicine,MD,2990,0.68,563,18.8,835,27.9,1592,53.2,36.9,26,2004,Internal Medicine Physicians,351,GA,959,32.1,2026-10-30
+65,University of Southern California Keck School of Medicine,MD,2952,0.67,728,24.7,746,25.3,1478,50.1,34.5,28.2,2002,Internal Medicine Physicians,384,CA,2106,71.3,2026-10-30
+66,"A.T. Still University of Health Sciences, College of Osteopathic Medicine, Kirksville",DO,2942,0.67,1343,45.6,435,14.8,1164,39.6,28.1,19,2003,Family Physicians,973,MO,486,16.5,2026-10-30
+67,Pennsylvania State University College of Medicine,MD,2860,0.65,662,23.1,647,22.6,1551,54.2,40.2,23.2,2006,Family Physicians,336,PA,961,33.6,2026-10-30
+68,Albany Medical College of Union University,MD,2798,0.64,668,23.9,707,25.3,1423,50.9,37,26.5,2001,Family Physicians,303,NY,732,26.2,2026-10-30
+69,State University of New York at Buffalo School of Medicine,MD,2758,0.63,601,21.8,699,25.3,1458,52.9,35,23.6,2000,Internal Medicine Physicians,307,NY,1194,43.3,2026-10-30
+70,University of Nebraska College of Medicine,MD,2726,0.62,808,29.6,545,20,1373,50.4,31.8,18.6,2002,Family Physicians,517,NE,1200,44,2026-10-30
+71,Washington University School of Medicine,MD,2706,0.62,395,14.6,687,25.4,1624,60,35.8,24.2,2002,Radiologists,239,MO,419,15.5,2026-10-30
+72,Icahn School of Medicine at Mount Sinai,MD,2692,0.61,426,15.8,633,23.5,1633,60.7,37.5,31.5,2000,Internal Medicine Physicians,278,NY,972,36.1,2026-10-30
+73,Duke University School of Medicine,MD,2689,0.61,408,15.2,769,28.6,1512,56.2,36.9,26.9,2003,Radiologists,258,NC,566,21,2026-10-30
+74,Clvlnd Clinic Lerner College of Medicine of Case Wstn Rsv University,MD,2612,0.59,557,21.3,698,26.7,1357,52,35.8,27.4,2001,Internal Medicine Physicians,271,OH,733,28.1,2026-10-30
+75,"University of California, San Diego School of Medicine",MD,2591,0.59,659,25.4,533,20.6,1399,54,34.8,29.7,2004,Internal Medicine Physicians,306,CA,1785,68.9,2026-10-30
+76,University of Kentucky College of Medicine,MD,2581,0.59,778,30.1,556,21.5,1247,48.3,33.1,19.7,2006,Family Physicians,352,KY,1147,44.4,2026-10-30
+77,"Midwestern University, Chicago College of Osteopathic Medicine",DO,2568,0.58,1032,40.2,343,13.4,1193,46.5,37.3,26.2,2008,Family Physicians,708,IL,824,32.1,2026-10-30
+78,West Virginia School of Osteopathic Medicine,DO,2555,0.58,1177,46.1,281,11,1097,42.9,41.3,19.8,2012,Family Physicians,699,WV,503,19.7,2026-10-30
+79,Yale University School of Medicine,MD,2554,0.58,362,14.2,725,28.4,1467,57.4,38,32.7,2003,Internal Medicine Physicians,242,CA,436,17.1,2026-10-30
+80,Vanderbilt University School of Medicine,MD,2545,0.58,354,13.9,762,29.9,1429,56.1,30.9,25.3,2003,Internal Medicine Physicians,232,TN,455,17.9,2026-10-30
+81,University of Arizona College of Medicine,MD,2504,0.57,675,27,504,20.1,1325,52.9,42.9,21.6,2009,Family Physicians,362,AZ,1190,47.5,2026-10-30
+82,University of Utah School of Medicine,MD,2496,0.57,633,25.4,553,22.2,1310,52.5,27,20.2,2005,Family Physicians,399,UT,1031,41.3,2026-10-30
+83,University of Puerto Rico School of Medicine,MD,2462,0.56,386,15.7,657,26.7,1419,57.6,35.5,12.8,1998,Internal Medicine Physicians,197,FL,396,16.1,2026-10-30
+84,"University of Missouri, Columbia School of Medicine",MD,2452,0.56,669,27.3,573,23.4,1210,49.3,35.2,21.5,2002,Family Physicians,374,MO,952,38.8,2026-10-30
+85,Oregon Health Sciences University School of Medicine,MD,2448,0.56,796,32.5,471,19.2,1181,48.2,42.6,27,2008,Family Physicians,465,OR,1064,43.5,2026-10-30
+86,"Ohio University, College of Osteopathic Medicine",DO,2442,0.56,1057,43.3,368,15.1,1017,41.6,40.1,20.9,2008,Family Physicians,730,OH,1475,60.4,2026-10-30
+87,West Virginia University School of Medicine,MD,2436,0.55,664,27.3,547,22.5,1225,50.3,32.5,22.8,2006,Family Physicians,347,WV,738,30.3,2026-10-30
+88,Des Moines University of Osteopathic Medicine and Health Sciences,DO,2434,0.55,1084,44.5,343,14.1,1007,41.4,30.8,19.7,2003,Family Physicians,729,IA,345,14.2,2026-10-30
+89,University of Massachusetts Medical School,MD,2425,0.55,820,33.8,399,16.5,1206,49.7,45.1,32,2006,Internal Medicine Physicians,383,MA,1253,51.7,2026-10-30
+90,State University of NY Upstate Medical University,MD,2399,0.55,578,24.1,547,22.8,1274,53.1,32.7,24.9,1999,Family Physicians,271,NY,934,38.9,2026-10-30
+91,Howard University College of Medicine,MD,2376,0.54,757,31.9,549,23.1,1070,45,43.8,22,2003,Internal Medicine Physicians,363,MD,343,14.4,2026-10-30
+92,University of South Florida College of Medicine,MD,2355,0.54,495,21,538,22.8,1322,56.1,34.5,22,2006,Internal Medicine Physicians,230,FL,1222,51.9,2026-10-30
+93,"University of Chicago, Pritzker School of Medicine",MD,2346,0.53,395,16.8,578,24.6,1373,58.5,35.9,29.3,2002,Internal Medicine Physicians,224,IL,495,21.1,2026-10-30
+94,Louisiana State University School of Medicine in Shreveport,MD,2344,0.53,627,26.7,633,27,1084,46.2,31.2,14.2,2005,Family Physicians,309,LA,1274,54.4,2026-10-30
+95,"University of Colorado School of Medicine, Denver",MD,2332,0.53,707,30.3,501,21.5,1124,48.2,38.5,22.7,2004,Family Physicians,405,CO,1021,43.8,2026-10-30
+96,Eastern Virginia Medical School,MD,2317,0.53,629,27.1,493,21.3,1195,51.6,37.8,23,2007,Family Physicians,307,VA,712,30.7,2026-10-30
+97,Northeastern Ohio University College of Medicine,MD,2288,0.52,584,25.5,526,23,1178,51.5,39.4,22.4,2004,Family Physicians,276,OH,1045,45.7,2026-10-30
+98,University of Rochester School of Medicine and Dentistry,MD,2287,0.52,518,22.6,555,24.3,1214,53.1,38.4,27.6,2002,Internal Medicine Physicians,291,NY,577,25.2,2026-10-30
+99,University of Vermont College of Medicine,MD,2218,0.5,568,25.6,483,21.8,1167,52.6,42.9,25.3,2005,Family Physicians,257,VT,317,14.3,2026-10-30
+100,University of South Carolina School of Medicine,MD,2205,0.5,649,29.4,436,19.8,1120,50.8,35.2,19.1,2007,Family Physicians,334,SC,938,42.5,2026-10-30

@@ -1,0 +1,52 @@
+per_capita_rank,state_code,state_name,population,active_medicare_physicians,physicians_per_100k,nurse_practitioners,physician_assistants,combined_nps_and_pas,primary_care_physicians,apps_per_primary_care_physician,scarcest_specialty,scarcest_specialty_count,scarcest_specialty_per_100k,scarcest_specialty_pct_of_us_rate,top_feeder_medical_school,top_feeder_school_physicians_in_state,top_feeder_school_share_pct,in_50plus_clinician_groups_pct,telehealth_pct,cms_source_modified
+1,DC,District of Columbia,702250,3747,533.6,1087,596,1683,793,2.12,Orthopedic Surgeons,67,9.5,129,Georgetown University School of Medicine,218,9.4,93.1,33.6,2026-10-30
+2,MA,Massachusetts,7136171,23531,329.7,8172,4419,12591,5721,2.2,Urologists,271,3.8,125,University of Massachusetts Medical School,1253,8.5,86,35.6,2026-10-30
+3,CT,Connecticut,3675069,10861,295.5,3955,2719,6674,2542,2.63,Ophthalmologists,238,6.5,121,University of Connecticut School of Medicine,667,11.2,84.1,25.9,2026-10-30
+4,MN,Minnesota,5793151,15813,273,5337,3813,9150,4641,1.97,Anesthesiologists,763,13.2,98,University of Minnesota Medical School,3326,31.8,92.7,31.8,2026-10-30
+5,NY,New York,19867248,54185,272.7,15457,11439,26896,12464,2.16,Orthopedic Surgeons,1452,7.3,99,New York College of Osteopathic Medicine of New York Institute of Technology,1963,7.4,82.5,28,2026-10-30
+6,ME,Maine,1405012,3765,268,1751,1035,2786,1132,2.46,Endocrinologists,26,1.9,87,"University of New England, College of Osteopathic Medicine",372,15.3,86.9,20.2,2026-10-30
+7,VT,Vermont,648493,1726,266.2,630,324,954,507,1.88,Gastroenterologists,21,3.2,69,University of Vermont College of Medicine,317,26.1,87.9,28.3,2026-10-30
+8,DE,Delaware,1051917,2732,259.7,1130,622,1752,873,2.01,Dermatologists,34,3.2,80,Philadelphia College of Osteopathic Medicine,211,14.1,77.4,26.8,2026-10-30
+9,NH,New Hampshire,1409032,3641,258.4,1615,954,2569,979,2.62,Ophthalmologists,76,5.4,101,"University of New England, College of Osteopathic Medicine",138,6.4,85.9,29.1,2026-10-30
+10,AK,Alaska,740133,1908,257.8,722,549,1271,587,2.17,Endocrinologists,7,0.9,45,University of Washington School of Medicine,203,14.5,64.9,28.3,2026-10-30
+11,PA,Pennsylvania,13078751,33535,256.4,10173,8394,18567,9111,2.04,Dermatologists,534,4.1,102,Philadelphia College of Osteopathic Medicine,2745,13.7,88,26.2,2026-10-30
+12,NJ,New Jersey,9500851,23749,250,7321,3472,10793,5957,1.81,Dermatologists,394,4.1,103,Rutgers New Jersey Medical School,1372,11.6,76,26,2026-10-30
+13,MT,Montana,1137233,2798,246,1029,853,1882,783,2.4,Endocrinologists,13,1.1,54,University of Washington School of Medicine,300,15.7,74.5,20.3,2026-10-30
+14,OR,Oregon,4272371,10285,240.7,2990,2475,5465,3153,1.73,Endocrinologists,69,1.6,76,Oregon Health Sciences University School of Medicine,1064,14.9,82.1,26.9,2026-10-30
+15,IL,Illinois,12710158,30351,238.8,11027,4306,15333,8573,1.79,Dermatologists,481,3.8,94,"University of Illinois College of Medicine (Chicago, Peoria, Rockford, Urbana)",2083,12.6,82.9,25.8,2026-10-30
+16,RI,Rhode Island,1112308,2652,238.4,1097,536,1633,851,1.92,Anesthesiologists,108,9.7,72,Warren Alpert Medical School of Brown University,176,11.5,82.2,23.5,2026-10-30
+17,HI,Hawaii,1446146,3437,237.7,785,351,1136,997,1.14,Neurologists,60,4.1,74,University of Hawaii John a. Burns School of Medicine,670,28.9,74.7,31.5,2026-10-30
+18,MD,Maryland,6263220,14873,237.5,5984,2768,8752,4151,2.11,Cardiologists,526,8.4,95,University of Maryland School of Medicine,1202,13.9,81.9,29.5,2026-10-30
+19,WI,Wisconsin,5960975,13955,234.1,5514,3206,8720,3614,2.41,Ophthalmologists,277,4.6,87,Medical College of Wisconsin,1574,18.7,89.9,21.7,2026-10-30
+20,OH,Ohio,11883304,27577,232.1,13733,4545,18278,7291,2.51,Psychiatrists,892,7.5,88,Ohio State University College of Medicine,2047,12.4,86.4,21.5,2026-10-30
+21,MI,Michigan,10140459,23217,229,7638,5751,13389,7066,1.89,Oncologists,403,4,78,Wayne State University School of Medicine,3337,23.1,76.9,25.9,2026-10-30
+22,WV,West Virginia,1769979,4042,228.4,2118,975,3093,1325,2.33,Dermatologists,35,2,49,West Virginia University School of Medicine,738,31,85.1,19.8,2026-10-30
+23,CO,Colorado,5957493,13395,224.8,4685,3763,8448,3517,2.4,Psychiatrists,413,6.9,82,"University of Colorado School of Medicine, Denver",1021,10.6,79.5,25.7,2026-10-30
+24,CA,California,39431263,88501,224.4,15489,9729,25218,27625,0.91,Cardiologists,2681,6.8,77,"University of California, Geffen School of Medicine",2467,4.8,80.4,31.2,2026-10-30
+25,IN,Indiana,6924275,15120,218.4,7900,2231,10131,3951,2.56,Psychiatrists,389,5.6,66,Indiana University School of Medicine,3669,41,84.4,15.6,2026-10-30
+26,ND,North Dakota,796568,1736,217.9,946,354,1300,384,3.39,Endocrinologists,10,1.3,59,University of North Dakota School of Medicine,427,45.5,89,14.3,2026-10-30
+27,FL,Florida,23372215,50506,216.1,23323,8243,31566,14469,2.18,Psychiatrists,1464,6.3,74,"University of Miami, Lm Miller School of Medicine",1659,7.4,75.2,23.4,2026-10-30
+28,LA,Louisiana,4597740,9865,214.6,4821,1378,6199,2759,2.25,Endocrinologists,74,1.6,76,Louisiana State University School of Medicine in New Orleans,2493,39,67.4,16.4,2026-10-30
+29,WA,Washington,7958180,17008,213.7,5160,3520,8680,4936,1.76,Psychiatrists,510,6.4,76,University of Washington School of Medicine,1648,16,87.4,28.2,2026-10-30
+30,NC,North Carolina,11046024,23560,213.3,9694,7692,17386,6134,2.83,Anesthesiologists,1179,10.7,79,University of North Carolina at Chapel Hill School of Medicine,1692,11.2,85.7,22.9,2026-10-30
+31,SD,South Dakota,924669,1930,208.7,1094,547,1641,612,2.68,Cardiologists,40,4.3,49,Sanford School of Medicine of University of South Dakota,433,37.9,85.4,11.7,2026-10-30
+32,MO,Missouri,6245466,12887,206.3,5761,1514,7275,3402,2.14,Urologists,145,2.3,77,"University of Missouri, Columbia School of Medicine",952,12.1,82.9,15.9,2026-10-30
+33,KS,Kansas,2970606,6126,206.2,3419,1181,4600,1640,2.8,Dermatologists,80,2.7,67,"University of Kansas School of Medicine (Kansas City, Wichita, Salina)",1925,47.1,68.7,22.4,2026-10-30
+34,IA,Iowa,3241488,6553,202.2,3652,1391,5043,1876,2.69,Neurologists,117,3.6,65,"University of Iowa, Rj & L Carver College of Medicine",1165,32,79.3,10.7,2026-10-30
+35,SC,South Carolina,5478831,11009,200.9,4628,2112,6740,3084,2.19,Endocrinologists,83,1.5,71,Medical University of South Carolina College of Medicine,1616,21.4,82.5,18.3,2026-10-30
+36,AZ,Arizona,7582384,15169,200.1,6977,3168,10145,4061,2.5,Endocrinologists,115,1.5,71,University of Arizona College of Medicine,1190,14.1,76.3,23.1,2026-10-30
+37,KY,Kentucky,4588372,9183,200.1,6525,1404,7929,2610,3.04,Dermatologists,123,2.7,67,University of Louisville School of Medicine,1452,25.2,83.3,15.6,2026-10-30
+38,VA,Virginia,8811195,17205,195.3,6966,3507,10473,4637,2.26,Neurologists,408,4.6,83,"Virginia Commonwealth University, School of Medicine",992,9.6,79.9,25.4,2026-10-30
+39,NE,Nebraska,2005465,3863,192.6,1860,1201,3061,1085,2.82,Dermatologists,56,2.8,69,University of Nebraska College of Medicine,1200,47.8,74.7,15.7,2026-10-30
+40,NM,New Mexico,2130256,4033,189.3,2122,752,2874,1385,2.08,Dermatologists,43,2,50,University of New Mexico School of Medicine,611,26.9,78.9,19.6,2026-10-30
+41,GA,Georgia,11180878,20876,186.7,8845,3938,12783,5822,2.2,Psychiatrists,643,5.8,68,Medical College of Georgia School of Medicine,2088,16.6,73.8,20.6,2026-10-30
+42,TN,Tennessee,7227750,13475,186.4,9403,2676,12079,4019,3.01,Psychiatrists,364,5,59,University of Tennessee Health Science Center College of Medicine,1622,19.5,79.8,16.6,2026-10-30
+43,UT,Utah,3503613,6378,182,2364,1751,4115,1463,2.81,Endocrinologists,31,0.9,42,University of Utah School of Medicine,1031,22,79,24,2026-10-30
+44,AL,Alabama,5157699,9349,181.3,5350,1041,6391,2896,2.21,Endocrinologists,64,1.2,58,University of Alabama School of Medicine,2068,33,59.4,12.2,2026-10-30
+45,AR,Arkansas,3088354,5599,181.3,3313,525,3838,1885,2.04,Endocrinologists,37,1.2,56,University of Arkansas College of Medicine,1855,54.9,74.3,13.9,2026-10-30
+46,OK,Oklahoma,4095393,7173,175.1,3088,1638,4726,2287,2.07,Gastroenterologists,105,2.6,54,University of Oklahoma College of Medicine,1868,40.6,75.7,19.9,2026-10-30
+47,ID,Idaho,2001619,3496,174.7,1643,1387,3030,1096,2.76,Endocrinologists,13,0.6,31,University of Washington School of Medicine,305,12.7,70.7,16.5,2026-10-30
+48,TX,Texas,31290831,53800,171.9,21060,7904,28964,15063,1.92,Psychiatrists,1610,5.1,61,University of Texas Medical Branch at Galveston,2924,9.8,75.1,23,2026-10-30
+49,MS,Mississippi,2943045,4823,163.9,4261,331,4592,1378,3.33,Psychiatrists,101,3.4,40,University of Mississippi School of Medicine,1611,47.6,63.6,9.7,2026-10-30
+50,WY,Wyoming,587618,963,163.9,453,261,714,334,2.14,Endocrinologists,1,0.2,8,University of Washington School of Medicine,110,16.2,55.2,15.2,2026-10-30
+51,NV,Nevada,3267467,5179,158.5,2617,913,3530,1534,2.3,Urologists,53,1.6,53,University of Nevada School of Medicine,408,14.9,59.5,17,2026-10-30
